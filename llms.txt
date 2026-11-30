@@ -88,9 +88,9 @@ PlacementClass is a free study site for Indian students: GATE Computer Science (
 
 ## Study guides
 
-- [GATE CS Complete Guide](https://www.placementclass.com/blog/subjects/gate-cs/): The full GATE Computer Science syllabus in order: digital logic, maths, TOC, compilers, COA, DBMS, OS, networks, DSA and aptitude.
 - [GATE DA Complete Guide](https://www.placementclass.com/blog/subjects/gate-da/): The full GATE Data Science and AI syllabus in order: maths, Python DSA, machine learning, AI, databases, data warehousing and aptitude.
 - [Python Tutorial](https://www.placementclass.com/blog/subjects/python/): Learn Python step by step: fundamentals, data structures, OOP, databases, data science, web development and interview practice.
+- [GATE CS Complete Guide](https://www.placementclass.com/blog/subjects/gate-cs/): The full GATE Computer Science syllabus in order: digital logic, maths, TOC, compilers, COA, DBMS, OS, networks, DSA and aptitude.
 
 ## Blog
 
