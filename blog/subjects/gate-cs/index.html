@@ -1,0 +1,641 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GATE CS — Blog · PlacementClass</title><meta name="description" content="The full GATE Computer Science syllabus in order: digital logic, maths, TOC, compilers, COA, DBMS, OS, networks, DSA and aptitude."><link rel="canonical" href="https://www.placementclass.com/blog/subjects/gate-cs/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#4f46e5"><meta property="og:type" content="website"><meta property="og:site_name" content="PlacementClass"><meta property="og:title" content="GATE CS — Blog · PlacementClass"><meta property="og:description" content="The full GATE Computer Science syllabus in order: digital logic, maths, TOC, compilers, COA, DBMS, OS, networks, DSA and aptitude."><meta property="og:url" content="https://www.placementclass.com/blog/subjects/gate-cs/"><meta property="og:image" content="https://www.placementclass.com/og-default.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PlacementClass — Crack your placement. Have fun doing it."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="GATE CS — Blog · PlacementClass"><meta name="twitter:description" content="The full GATE Computer Science syllabus in order: digital logic, maths, TOC, compilers, COA, DBMS, OS, networks, DSA and aptitude."><meta name="twitter:image" content="https://www.placementclass.com/og-default.png"><meta name="twitter:image:alt" content="PlacementClass — Crack your placement. Have fun doing it."><meta name="pc-game-section" content="blog" data-pc-game-init><script type="module" src="/_astro/GameInit.astro_astro_type_script_index_0_lang.BhOPdStP.js"></script><link rel="stylesheet" href="/_astro/_subject_.N_5rmIue.css">
+<link rel="stylesheet" href="/_astro/_slug_.DY7TtX2K.css"></head> <body class="flex min-h-screen flex-col"> <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-brand-600 focus:px-4 focus:py-2 focus:text-white">
+Skip to content
+</a> <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/75" data-astro-cid-3ef6ksr2> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl ">  <div class="flex h-16 items-center justify-between" data-astro-cid-3ef6ksr2> <a href="/" class="flex items-center gap-2 font-display text-lg font-semibold text-slate-900" data-astro-cid-3ef6ksr2> <span class="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 text-white" data-astro-cid-3ef6ksr2> <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-3ef6ksr2="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M17.7 6.3l-2.4 2.4M8.7 15.3l-2.4 2.4"/></svg> </span> PlacementClass </a>  <nav class="hidden items-center gap-1 lg:flex" aria-label="Primary" data-astro-cid-3ef6ksr2> <a href="/" class="rounded-lg px-2.5 py-2 text-base font-semibold transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Home </a><details class="group relative" data-nav-dropdown data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden px-2.5 py-2 text-base font-semibold text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Placement Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2> <path d="m6 9 6 6 6-6" data-astro-cid-3ef6ksr2></path> </svg> </summary> <ul class="absolute left-0 top-full z-50 mt-1 w-60 rounded-xl border border-slate-200 bg-white py-1 shadow-lg overflow-hidden" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/courses/claude-code/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Claude Code </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/generative-ai/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Generative AI </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/n8n/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> n8n Automation </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/data-science/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Data Science </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/data-analytics/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Data Analytics </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/dsa-complete/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> DSA </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/languages/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Languages </a> </li><li class="mt-1 border-t border-slate-100 pt-1" data-astro-cid-3ef6ksr2> <a href="/courses/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> All Courses </a> </li> </ul> </details><details class="group relative" data-nav-dropdown data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden px-2.5 py-2 text-base font-semibold text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2> <path d="m6 9 6 6 6-6" data-astro-cid-3ef6ksr2></path> </svg> </summary> <ul class="absolute left-0 top-full z-50 mt-1 w-60 rounded-xl border border-slate-200 bg-white py-1 shadow-lg " data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <details class="group/sub relative" data-nav-sub data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-4 py-2.5 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-none" data-astro-cid-3ef6ksr2> GATE-CS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2><path d="m9 6 6 6-6 6" data-astro-cid-3ef6ksr2></path></svg> </summary> <ul class="absolute left-full top-0 z-50 -ml-1 w-64 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/gate/cs/lectures/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Lectures </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/cs/pyq/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Previous Year Questions (PYQ) </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/cs/practice-test/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Practice Test </a> </li> </ul> </details> </li><li data-astro-cid-3ef6ksr2> <details class="group/sub relative" data-nav-sub data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-4 py-2.5 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-none" data-astro-cid-3ef6ksr2> GATE-DA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2><path d="m9 6 6 6-6 6" data-astro-cid-3ef6ksr2></path></svg> </summary> <ul class="absolute left-full top-0 z-50 -ml-1 w-64 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/gate/da/lectures/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Lectures </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/da/pyq/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Previous Year Questions (PYQ) </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/da/practice-test/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Practice Test </a> </li> </ul> </details> </li> </ul> </details><a href="/jobs" class="rounded-lg px-2.5 py-2 text-base font-semibold transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Jobs </a><a href="/blog" aria-current="page" class="rounded-lg px-2.5 py-2 text-base font-semibold transition-colors text-brand-700" data-astro-cid-3ef6ksr2> Blog </a> </nav> <div class="flex items-center gap-2" data-astro-cid-3ef6ksr2>  <div class="hidden items-center gap-1 lg:flex" data-astro-cid-3ef6ksr2> <a data-auth-anon href="/account/" class="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2>
+Log In
+</a> <div data-auth-anon data-astro-cid-3ef6ksr2> <a href="/account/?mode=register" class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-3.5 py-2 text-sm font-semibold text-brand-700 ring-1 ring-inset ring-brand-600 hover:bg-brand-50 " data-astro-cid-3ef6ksr2="true">
+Join for Free
+</a> </div> </div>  <astro-island uid="takE1" component-url="/_astro/UserMenu.CXCdgk5S.js" component-export="default" renderer-url="/_astro/client.D3UIzsV8.js" props="{&quot;notifications&quot;:[0,true],&quot;data-astro-cid-3ef6ksr2&quot;:[0,true]}" ssr client="idle" opts="{&quot;name&quot;:&quot;UserMenu&quot;,&quot;value&quot;:true}"></astro-island> <button id="nav-toggle" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg text-slate-700 hover:bg-slate-100 lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-astro-cid-3ef6ksr2> <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="nav-open-icon" data-astro-cid-3ef6ksr2="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> <svg class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="nav-close-icon" data-astro-cid-3ef6ksr2="true"><path d="M18 6 6 18M6 6l12 12"/></svg> </button> </div> </div>  </div> <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white lg:hidden" data-astro-cid-3ef6ksr2> <div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl ">  <nav class="flex flex-col gap-1 py-4" aria-label="Mobile" data-astro-cid-3ef6ksr2> <a href="/" class="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Home </a><details data-nav-dropdown class="group" data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Placement Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2> <path d="m6 9 6 6 6-6" data-astro-cid-3ef6ksr2></path> </svg> </summary> <ul class="mb-1 ml-3 border-l border-slate-200 pl-2" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/courses/claude-code/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Claude Code </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/generative-ai/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Generative AI </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/n8n/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> n8n Automation </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/data-science/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Data Science </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/data-analytics/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Data Analytics </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/dsa-complete/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> DSA </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/languages/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Languages </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> All Courses </a> </li> </ul> </details><details data-nav-dropdown class="group" data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> GATE Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2> <path d="m6 9 6 6 6-6" data-astro-cid-3ef6ksr2></path> </svg> </summary> <ul class="mb-1 ml-3 border-l border-slate-200 pl-2" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <details class="group/sub" data-nav-sub data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-3 py-2 text-sm text-slate-600 hover:bg-slate-50" data-astro-cid-3ef6ksr2> GATE-CS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open/sub:rotate-90 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2><path d="m9 6 6 6-6 6" data-astro-cid-3ef6ksr2></path></svg> </summary> <ul class="mb-1 ml-3 border-l border-slate-200 pl-2" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/gate/cs/lectures/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Lectures </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/cs/pyq/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Previous Year Questions (PYQ) </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/cs/practice-test/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Practice Test </a> </li> </ul> </details> </li><li data-astro-cid-3ef6ksr2> <details class="group/sub" data-nav-sub data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-3 py-2 text-sm text-slate-600 hover:bg-slate-50" data-astro-cid-3ef6ksr2> GATE-DA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open/sub:rotate-90 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2><path d="m9 6 6 6-6 6" data-astro-cid-3ef6ksr2></path></svg> </summary> <ul class="mb-1 ml-3 border-l border-slate-200 pl-2" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/gate/da/lectures/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Lectures </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/da/pyq/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Previous Year Questions (PYQ) </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/da/practice-test/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Practice Test </a> </li> </ul> </details> </li> </ul> </details><a href="/jobs" class="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Jobs </a><a href="/blog" class="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Blog </a> <a data-auth-anon href="/account/" class="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2>
+Log In
+</a> <div data-auth-anon class="mt-2" data-astro-cid-3ef6ksr2> <a href="/account/?mode=register" class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-5 py-2.5 text-sm font-semibold text-brand-700 ring-1 ring-inset ring-brand-600 hover:bg-brand-50 w-full" data-astro-cid-3ef6ksr2="true">
+Join for Free
+</a> </div>  <div data-auth-user class="hidden" data-astro-cid-3ef6ksr2> <p class="mt-3 border-t border-slate-200 px-3 pb-1 pt-4 text-xs font-semibold uppercase tracking-wide text-slate-500" data-astro-cid-3ef6ksr2>
+Account
+</p> <a href="/account/" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> My Profile </a><a href="/courses/" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> My Courses </a><a href="/leaderboard/" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Leaderboard </a><a href="/account/purchases/" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> My Purchases </a> <button type="button" data-logout class="block w-full rounded-lg px-3 py-2.5 text-left text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2>
+Log out
+</button> </div> <a href="https://www.youtube.com/@gate_da_ai" class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-5 py-2.5 text-sm bg-white text-slate-900 ring-1 ring-inset ring-slate-200 hover:bg-slate-50 mt-1" target="_blank" rel="noopener" data-astro-cid-3ef6ksr2="true"> <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-3ef6ksr2="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg> Watch on YouTube
+</a> </nav>  </div> </div> </header>  <div class="border-b border-slate-100 bg-white" data-astro-cid-3ef6ksr2> <div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl ">  <nav aria-label="Courses quick links" class="course-rail flex items-center gap-1 overflow-x-auto py-1.5" data-astro-cid-3ef6ksr2> <a href="/courses/generative-ai/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GenAI </a><a href="/courses/data-science/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Data Science </a><a href="/courses/data-analytics/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Data Analytics </a><a href="/courses/dsa-complete/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> DSA </a><a href="/courses/python-complete/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Python </a><a href="/gate/cs/pyq/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE-CS PYQ </a><a href="/gate/da/pyq/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE-DA PYQ </a><a href="/gate/cs/practice-test/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE-CS Practice Test </a><a href="/gate/da/practice-test/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE-DA Practice Test </a> </nav>  </div> </div>  <script type="module">const s=document.getElementById("nav-toggle"),l=document.getElementById("mobile-menu"),f=document.getElementById("nav-open-icon"),m=document.getElementById("nav-close-icon"),o=Array.from(document.querySelectorAll("details[data-nav-dropdown]")),u=e=>{let t=!1;for(const n of o)n===e||!n.open||(n.open=!1,t=!0);return t};for(const e of o)e.addEventListener("toggle",()=>{e.open?u(e):e.querySelectorAll("details[data-nav-sub]").forEach(t=>t.open=!1)});const d=Array.from(document.querySelectorAll("details[data-nav-sub]"));for(const e of d)e.addEventListener("toggle",()=>{if(e.open)for(const t of d)t!==e&&t.parentElement?.parentElement===e.parentElement?.parentElement&&(t.open=!1)});const a=window.matchMedia("(hover: hover) and (min-width: 1024px)"),i=new WeakMap,p=Array.from(document.querySelectorAll("nav[aria-label='Primary'] details[data-nav-dropdown], nav[aria-label='Primary'] details[data-nav-sub]"));for(const e of p)e.addEventListener("pointerenter",t=>{!a.matches||t.pointerType!=="mouse"||(window.clearTimeout(i.get(e)),e.open=!0)}),e.addEventListener("pointerleave",t=>{!a.matches||t.pointerType!=="mouse"||i.set(e,window.setTimeout(()=>e.open=!1,180))}),e.querySelector(":scope > summary")?.addEventListener("click",t=>{a.matches&&t.detail>0&&t.preventDefault()});document.addEventListener("pointerdown",e=>{const t=e.target;for(const n of o)n.open&&!n.contains(t)&&(n.open=!1)});const c=e=>{l?.classList.toggle("hidden",!e),f?.classList.toggle("hidden",e),m?.classList.toggle("hidden",!e),s?.setAttribute("aria-expanded",String(e)),s?.setAttribute("aria-label",e?"Close menu":"Open menu"),e||u()};s?.addEventListener("click",()=>c(l?.classList.contains("hidden")??!0));l?.querySelectorAll("a").forEach(e=>e.addEventListener("click",()=>c(!1)));document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;const t=d.find(r=>r.open);if(t){t.open=!1,t.querySelector("summary")?.focus();return}const n=o.find(r=>r.open);if(n){n.open=!1,n.querySelector("summary")?.focus();return}c(!1)});</script> <script type="module" src="/_astro/Header.astro_astro_type_script_index_1_lang.1Irm3vwK.js"></script> <main id="main" class="flex-1">  <div class="blog-reader mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8" data-blog-reader data-collapse-others="true"> <nav aria-label="Subjects" class="blog-topnav -mx-4 overflow-x-auto px-4 py-3 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8"> <ul class="flex w-max items-center gap-1.5"> <li> <a href="/blog/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100"> <span aria-hidden="true">← </span>All blogs
+</a> </li> <li> <a href="/blog/subjects/gate-cs/" aria-current="page" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 bg-brand-600 text-white"> GATE CS </a> </li><li> <a href="/blog/subjects/gate-da/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> GATE DA </a> </li><li> <a href="/blog/subjects/python/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Python </a> </li><li> <a href="/blog/subjects/sql/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> SQL </a> </li><li> <a href="/blog/subjects/java/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Java </a> </li><li> <a href="/blog/subjects/machine-learning/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Machine Learning </a> </li><li> <a href="/blog/subjects/deep-learning/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Deep Learning </a> </li><li> <a href="/blog/subjects/artificial-intelligence/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Artificial Intelligence </a> </li><li> <a href="/blog/subjects/generative-ai/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Generative AI </a> </li><li> <a href="/blog/subjects/data-science/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Data Science </a> </li><li> <a href="/blog/subjects/data-analytics/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Data Analytics </a> </li><li> <a href="/blog/subjects/data-analyst/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Data Analyst </a> </li><li> <a href="/blog/subjects/excel/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Excel </a> </li><li> <a href="/blog/subjects/advanced-excel/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Advanced Excel </a> </li><li> <a href="/blog/subjects/power-bi/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Power BI </a> </li><li> <a href="/blog/subjects/statistics/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Statistics </a> </li><li> <a href="/blog/subjects/nlp/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Natural Language Processing </a> </li><li> <a href="/blog/subjects/dsa/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Data Structures and Algorithms </a> </li><li> <a href="/blog/subjects/dbms/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Database Management Systems </a> </li><li> <a href="/blog/subjects/cloud-computing/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Cloud Computing </a> </li><li> <a href="/blog/subjects/interview-prep/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Interview Preparation </a> </li> </ul> </nav> <div class="mt-4 border-t border-slate-200 pt-6 lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-10"> <button type="button" data-toc-open class="mb-5 inline-flex items-center gap-2 rounded-lg bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 ring-1 ring-slate-200 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 lg:hidden" aria-controls="blog-toc" aria-expanded="false"> <span aria-hidden="true">☰</span> Contents
+</button> <div data-toc-backdrop class="fixed inset-0 z-[55] bg-slate-900/40 opacity-0 pointer-events-none transition-opacity data-[open=true]:opacity-100 data-[open=true]:pointer-events-auto lg:hidden"></div> <aside id="blog-toc" data-toc aria-label="GATE CS topics" class="fixed inset-y-0 left-0 z-[60] w-80 max-w-[85vw] -translate-x-full overflow-y-auto bg-white p-5 shadow-xl transition-transform data-[open=true]:translate-x-0 lg:sticky lg:top-20 lg:z-auto lg:max-h-[calc(100vh-6rem)] lg:w-auto lg:max-w-none lg:translate-x-0 lg:self-start lg:bg-transparent lg:p-0 lg:pr-2 lg:shadow-none"> <div class="mb-3 flex items-center justify-between"> <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">GATE CS topics</p> <button type="button" data-toc-close class="rounded p-1 text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 lg:hidden" aria-label="Close contents">✕</button> </div> <ul class="space-y-0.5 border-l border-slate-200"> <li data-toc-group> <div class="flex items-center"> <a href="#digital-logic-and-design" data-toc-link data-target="digital-logic-and-design" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Digital Logic and Design </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Digital Logic and Design" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#number-systems-and-codes" data-toc-link data-target="number-systems-and-codes" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Number Systems and Codes </a> </li><li> <a href="#boolean-algebra-and-k-maps" data-toc-link data-target="boolean-algebra-and-k-maps" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Boolean Algebra and K-Maps </a> </li><li> <a href="#logic-gates" data-toc-link data-target="logic-gates" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Logic Gates </a> </li><li> <a href="#combinational-circuits" data-toc-link data-target="combinational-circuits" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Combinational Circuits </a> </li><li> <a href="#sequential-circuits" data-toc-link data-target="sequential-circuits" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Sequential Circuits </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#discrete-mathematics" data-toc-link data-target="discrete-mathematics" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Discrete Mathematics </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Discrete Mathematics" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#propositional-and-first-order-logic" data-toc-link data-target="propositional-and-first-order-logic" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Propositional and First-Order Logic </a> </li><li> <a href="#sets-relations-and-functions" data-toc-link data-target="sets-relations-and-functions" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Sets, Relations and Functions </a> </li><li> <a href="#combinatorics" data-toc-link data-target="combinatorics" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Combinatorics </a> </li><li> <a href="#graph-theory" data-toc-link data-target="graph-theory" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Graph Theory </a> </li><li> <a href="#groups-and-lattices" data-toc-link data-target="groups-and-lattices" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Groups and Lattices </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#engineering-mathematics" data-toc-link data-target="engineering-mathematics" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Engineering Mathematics </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Engineering Mathematics" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#linear-algebra" data-toc-link data-target="linear-algebra" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Linear Algebra </a> </li><li> <a href="#calculus" data-toc-link data-target="calculus" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Calculus </a> </li><li> <a href="#probability" data-toc-link data-target="probability" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Probability </a> </li><li> <a href="#statistics-and-distributions" data-toc-link data-target="statistics-and-distributions" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Statistics and Distributions </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#theory-of-computation" data-toc-link data-target="theory-of-computation" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Theory of Computation </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Theory of Computation" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#finite-automata" data-toc-link data-target="finite-automata" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Finite Automata </a> </li><li> <a href="#regular-expressions-and-languages" data-toc-link data-target="regular-expressions-and-languages" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Regular Expressions and Languages </a> </li><li> <a href="#context-free-grammars-and-pda" data-toc-link data-target="context-free-grammars-and-pda" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Context-Free Grammars and PDA </a> </li><li> <a href="#turing-machines" data-toc-link data-target="turing-machines" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Turing Machines </a> </li><li> <a href="#decidability" data-toc-link data-target="decidability" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Decidability </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#compiler-design" data-toc-link data-target="compiler-design" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Compiler Design </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Compiler Design" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#phases-of-a-compiler" data-toc-link data-target="phases-of-a-compiler" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Phases of a Compiler </a> </li><li> <a href="#lexical-analysis" data-toc-link data-target="lexical-analysis" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Lexical Analysis </a> </li><li> <a href="#parsing" data-toc-link data-target="parsing" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Parsing </a> </li><li> <a href="#syntax-directed-translation" data-toc-link data-target="syntax-directed-translation" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Syntax-Directed Translation </a> </li><li> <a href="#code-optimisation-and-generation" data-toc-link data-target="code-optimisation-and-generation" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Code Optimisation and Generation </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#computer-organization-and-architecture" data-toc-link data-target="computer-organization-and-architecture" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Computer Organization and Architecture </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Computer Organization and Architecture" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#number-representation-and-arithmetic" data-toc-link data-target="number-representation-and-arithmetic" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Number Representation and Arithmetic </a> </li><li> <a href="#instruction-set-and-addressing-modes" data-toc-link data-target="instruction-set-and-addressing-modes" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Instruction Set and Addressing Modes </a> </li><li> <a href="#pipelining" data-toc-link data-target="pipelining" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Pipelining </a> </li><li> <a href="#memory-hierarchy-and-cache" data-toc-link data-target="memory-hierarchy-and-cache" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Memory Hierarchy and Cache </a> </li><li> <a href="#io-and-dma" data-toc-link data-target="io-and-dma" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> I/O and DMA </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#database-management-systems" data-toc-link data-target="database-management-systems" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Database Management Systems </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Database Management Systems" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#er-model" data-toc-link data-target="er-model" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> ER Model </a> </li><li> <a href="#relational-algebra-and-sql" data-toc-link data-target="relational-algebra-and-sql" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Relational Algebra and SQL </a> </li><li> <a href="#normalisation" data-toc-link data-target="normalisation" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Normalisation </a> </li><li> <a href="#transactions-and-concurrency" data-toc-link data-target="transactions-and-concurrency" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Transactions and Concurrency </a> </li><li> <a href="#indexing-and-b-trees" data-toc-link data-target="indexing-and-b-trees" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Indexing and B+ Trees </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#operating-systems" data-toc-link data-target="operating-systems" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Operating Systems </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Operating Systems" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#processes-and-threads" data-toc-link data-target="processes-and-threads" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Processes and Threads </a> </li><li> <a href="#cpu-scheduling" data-toc-link data-target="cpu-scheduling" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> CPU Scheduling </a> </li><li> <a href="#synchronisation-and-deadlocks" data-toc-link data-target="synchronisation-and-deadlocks" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Synchronisation and Deadlocks </a> </li><li> <a href="#memory-management-and-paging" data-toc-link data-target="memory-management-and-paging" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Memory Management and Paging </a> </li><li> <a href="#file-systems-and-disk-scheduling" data-toc-link data-target="file-systems-and-disk-scheduling" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> File Systems and Disk Scheduling </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#computer-networks" data-toc-link data-target="computer-networks" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Computer Networks </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Computer Networks" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#layers-and-models" data-toc-link data-target="layers-and-models" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Layers and Models </a> </li><li> <a href="#data-link-and-mac" data-toc-link data-target="data-link-and-mac" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Data Link and MAC </a> </li><li> <a href="#ip-addressing-and-routing" data-toc-link data-target="ip-addressing-and-routing" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> IP Addressing and Routing </a> </li><li> <a href="#tcp-and-udp" data-toc-link data-target="tcp-and-udp" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> TCP and UDP </a> </li><li> <a href="#application-layer-protocols" data-toc-link data-target="application-layer-protocols" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Application Layer Protocols </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#data-structures-and-algorithms" data-toc-link data-target="data-structures-and-algorithms" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Data Structures and Algorithms </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Data Structures and Algorithms" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#complexity-and-recurrences" data-toc-link data-target="complexity-and-recurrences" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Complexity and Recurrences </a> </li><li> <a href="#arrays-stacks-queues-and-linked-lists" data-toc-link data-target="arrays-stacks-queues-and-linked-lists" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Arrays, Stacks, Queues and Linked Lists </a> </li><li> <a href="#trees-and-bst" data-toc-link data-target="trees-and-bst" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Trees and BST </a> </li><li> <a href="#hashing-and-heaps" data-toc-link data-target="hashing-and-heaps" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Hashing and Heaps </a> </li><li> <a href="#sorting-and-searching" data-toc-link data-target="sorting-and-searching" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Sorting and Searching </a> </li><li> <a href="#graph-algorithms" data-toc-link data-target="graph-algorithms" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Graph Algorithms </a> </li><li> <a href="#greedy-and-dynamic-programming" data-toc-link data-target="greedy-and-dynamic-programming" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Greedy and Dynamic Programming </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#general-aptitude" data-toc-link data-target="general-aptitude" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> General Aptitude </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle General Aptitude" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#verbal-ability" data-toc-link data-target="verbal-ability" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Verbal Ability </a> </li><li> <a href="#quantitative-aptitude" data-toc-link data-target="quantitative-aptitude" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Quantitative Aptitude </a> </li><li> <a href="#analytical-reasoning" data-toc-link data-target="analytical-reasoning" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Analytical Reasoning </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#practice-and-notes" data-toc-link data-target="practice-and-notes" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Practice and Notes </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Practice and Notes" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#syllabus-and-exam-pattern" data-toc-link data-target="syllabus-and-exam-pattern" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Syllabus and Exam Pattern </a> </li><li> <a href="#practice" data-toc-link data-target="practice" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Practice </a> </li><li> <a href="#last-minute-notes" data-toc-link data-target="last-minute-notes" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Last Minute Notes </a> </li> </ul> </li> </ul> </aside> <div class="min-w-0">  <nav aria-label="Breadcrumb" class="text-sm"> <ol class="flex flex-wrap items-center gap-1.5 text-slate-500"> <li><a href="/" class="hover:text-brand-700">Home</a></li> <li aria-hidden="true">/</li> <li><a href="/blog/" class="hover:text-brand-700">Blog</a></li> </ol> </nav> <article class="mt-5 max-w-3xl pb-12"> <header class="border-b border-slate-200 pb-6"> <h1 class="text-3xl font-bold text-slate-900 sm:text-4xl">GATE CS Complete Guide</h1> <p class="mt-3 text-lg text-slate-600">The full GATE Computer Science syllabus in order: digital logic, maths, TOC, compilers, COA, DBMS, OS, networks, DSA and aptitude.</p> <p class="mt-3 text-sm font-medium text-slate-500">57 topics, from the basics to practice</p> </header> <div class="blog-article mt-8"> <div class="max-w-none leading-relaxed text-slate-600 [&#38;>*+*]:mt-4 [&#38;_h2]:mt-8 [&#38;_h2]:text-lg [&#38;_h2]:font-bold [&#38;_h2]:text-slate-900 [&#38;_h3]:mt-6 [&#38;_h3]:text-base [&#38;_h3]:font-semibold [&#38;_h3]:text-slate-900 [&#38;_h4]:mt-5 [&#38;_h4]:text-sm [&#38;_h4]:font-semibold [&#38;_h4]:text-slate-900 [&#38;_ul]:list-disc [&#38;_ul]:pl-5 [&#38;_ol]:list-decimal [&#38;_ol]:pl-5 [&#38;_li+li]:mt-1.5 [&#38;_strong]:text-slate-800 [&#38;_a]:font-medium [&#38;_a]:text-brand-700 [&#38;_a:hover]:text-brand-800 [&#38;_code]:rounded [&#38;_code]:bg-slate-100 [&#38;_code]:px-1 [&#38;_code]:py-0.5 [&#38;_code]:text-[0.85em] [&#38;_code]:text-slate-800 [&#38;_pre]:overflow-x-auto [&#38;_pre]:rounded-lg [&#38;_pre]:bg-slate-50 [&#38;_pre]:p-4 [&#38;_pre]:text-sm [&#38;_pre]:leading-relaxed [&#38;_pre]:text-slate-800 [&#38;_pre]:ring-1 [&#38;_pre]:ring-slate-200 [&#38;_pre_code]:bg-transparent [&#38;_pre_code]:p-0 [&#38;_pre_code]:text-[1em] [&#38;_pre_code]:text-inherit [&#38;_blockquote]:border-l-4 [&#38;_blockquote]:border-brand-200 [&#38;_blockquote]:pl-4 [&#38;_blockquote]:text-slate-700 [&#38;_blockquote]:italic [&#38;_table]:block [&#38;_table]:w-max [&#38;_table]:max-w-full [&#38;_table]:overflow-x-auto [&#38;_table]:text-sm [&#38;_th]:border [&#38;_th]:border-slate-200 [&#38;_th]:bg-slate-50 [&#38;_th]:px-3 [&#38;_th]:py-2 [&#38;_th]:text-left [&#38;_th]:font-semibold [&#38;_th]:text-slate-900 [&#38;_td]:border [&#38;_td]:border-slate-200 [&#38;_td]:px-3 [&#38;_td]:py-2 [&#38;_td]:align-top [&#38;_hr]:my-8 [&#38;_hr]:border-slate-200 text-lg">  <img src="/blog/gate-cs/banner-hero.svg" alt="GATE CS guide banner" width="600" height="120" loading="lazy" decoding="async">
+<p>GATE CS tests ten core subjects plus General Aptitude. This guide takes them one at a time, with the ideas you need, a worked example for each and diagrams you can watch. Read in order the first time, then use the contents on the left to revise any topic.</p>
+<p><strong>Exam at a glance:</strong> 65 questions, 100 marks, 3 hours. General Aptitude carries 15 marks and the rest is your subject (Engineering Mathematics and the core CS subjects). There are three question types: MCQ, MSQ (more than one correct option) and NAT (a typed number). Wrong MCQs lose 1/3 mark (1-mark questions) or 2/3 mark (2-mark questions). MSQ and NAT have no negative marking.</p>
+<h2 id="digital-logic-and-design">Digital Logic and Design</h2>
+<img src="/blog/gate-cs/banner-dld.svg" alt="Digital Logic and Design section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>Everything a computer does is built from circuits that work on 0s and 1s.</p>
+<h3 id="number-systems-and-codes">Number Systems and Codes</h3>
+<p>Computers use base 2. You must convert quickly between binary, octal (base 8), decimal and hexadecimal (base 16).</p>
+<ul>
+<li><strong>Binary to decimal:</strong> add the place values. <code>1011₂ = 8 + 2 + 1 = 11</code>.</li>
+<li><strong>Decimal to binary:</strong> divide by 2 repeatedly and read the remainders from bottom to top. <code>13 → 1101</code>.</li>
+<li><strong>Binary to hex:</strong> group bits in fours. <code>1010 1111₂ = AF₁₆</code>.</li>
+<li><strong>Signed numbers (n bits):</strong> sign-magnitude, 1’s complement and 2’s complement. Range of 2’s complement is <code>−2^(n−1)</code> to <code>2^(n−1) − 1</code>.</li>
+<li><strong>2’s complement of x:</strong> invert all bits and add 1. This is why <code>A − B</code> is done as <code>A + (2's complement of B)</code>.</li>
+<li><strong>Gray code:</strong> consecutive values differ in exactly one bit. <code>Gray = B ⊕ (B >> 1)</code>.</li>
+</ul>
+<h3 id="boolean-algebra-and-k-maps">Boolean Algebra and K-Maps</h3>
+<p>Boolean algebra has two values and three basic operations: AND (<code>·</code>), OR (<code>+</code>) and NOT (<code>'</code>).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Law</th><th>Form</th></tr></thead><tbody><tr><td>Identity</td><td><code>A + 0 = A</code>, <code>A · 1 = A</code></td></tr><tr><td>Complement</td><td><code>A + A' = 1</code>, <code>A · A' = 0</code></td></tr><tr><td>Absorption</td><td><code>A + A·B = A</code></td></tr><tr><td>De Morgan</td><td><code>(A·B)' = A' + B'</code>, <code>(A+B)' = A'·B'</code></td></tr></tbody></table>
+<p>A <strong>Karnaugh map</strong> simplifies an expression by grouping adjacent 1s in groups of 1, 2, 4, 8… (always a power of 2, as large as possible). Each group becomes one product term, and variables that change inside the group drop out. Cells on opposite edges are adjacent (the map wraps around). “Don’t care” cells (X) may be used as 1 when they make a bigger group.</p>
+<h3 id="logic-gates">Logic Gates</h3>
+<img src="/blog/gate-cs/logic-gates.svg" alt="Truth tables of AND, OR and XOR with each row highlighted in turn" width="600" height="296" loading="lazy" decoding="async">
+<p>NAND and NOR are <strong>universal gates</strong>: any circuit can be built using only NAND gates (or only NOR gates). XOR gives 1 when the inputs differ and XNOR gives 1 when they are equal. For n inputs, XOR is 1 when an odd number of inputs are 1.</p>
+<h3 id="combinational-circuits">Combinational Circuits</h3>
+<p>The output depends only on the present inputs.</p>
+<ul>
+<li><strong>Half adder:</strong> <code>Sum = A ⊕ B</code>, <code>Carry = A·B</code>.</li>
+<li><strong>Full adder:</strong> <code>Sum = A ⊕ B ⊕ Cin</code>, <code>Cout = AB + Cin(A ⊕ B)</code>.</li>
+<li><strong>Multiplexer (MUX):</strong> selects one of 2ⁿ inputs using n select lines. A 2ⁿ:1 MUX can implement any function of n+1 variables.</li>
+<li><strong>Decoder:</strong> n inputs → 2ⁿ outputs, exactly one active. Useful for memory addressing.</li>
+<li><strong>Encoder:</strong> the reverse of a decoder.</li>
+</ul>
+<p>Delay matters: a ripple-carry adder is slow because each carry waits for the previous one, so carry-lookahead adders compute carries in parallel.</p>
+<h3 id="sequential-circuits">Sequential Circuits</h3>
+<p>The output depends on inputs <strong>and</strong> stored state, so these circuits have memory.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Flip-flop</th><th>Characteristic equation</th></tr></thead><tbody><tr><td>SR</td><td><code>Q⁺ = S + R'·Q</code> (S = R = 1 not allowed)</td></tr><tr><td>D</td><td><code>Q⁺ = D</code></td></tr><tr><td>JK</td><td><code>Q⁺ = J·Q' + K'·Q</code> (J = K = 1 toggles)</td></tr><tr><td>T</td><td><code>Q⁺ = T ⊕ Q</code></td></tr></tbody></table>
+<p>A <strong>counter</strong> is flip-flops chained to count clock pulses. An n-bit ripple (asynchronous) counter counts modulo 2ⁿ. A <strong>ring counter</strong> of n flip-flops has n states; a <strong>Johnson counter</strong> has 2n states. Setup and hold times set how fast the clock can run.</p>
+<h2 id="discrete-mathematics">Discrete Mathematics</h2>
+<img src="/blog/gate-cs/banner-discrete.svg" alt="Discrete Mathematics section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>The mathematics of countable things: logic, sets, counting and graphs.</p>
+<h3 id="propositional-and-first-order-logic">Propositional and First-Order Logic</h3>
+<p>A proposition is a statement that is true or false. Connectives: <code>¬</code> (not), <code>∧</code> (and), <code>∨</code> (or), <code>→</code> (implies), <code>↔</code> (if and only if).</p>
+<ul>
+<li><code>p → q</code> is false only when p is true and q is false. It equals <code>¬p ∨ q</code>.</li>
+<li><strong>Contrapositive:</strong> <code>p → q ≡ ¬q → ¬p</code>. The converse <code>q → p</code> is <em>not</em> equivalent.</li>
+<li>A <strong>tautology</strong> is always true, a <strong>contradiction</strong> is always false.</li>
+<li><strong>First-order logic</strong> adds quantifiers: <code>∀x P(x)</code> (for all) and <code>∃x P(x)</code> (there exists). Negation flips them: <code>¬∀x P(x) ≡ ∃x ¬P(x)</code>.</li>
+</ul>
+<p>Watch the order: <code>∀x ∃y loves(x, y)</code> (everyone loves someone) is not the same as <code>∃y ∀x loves(x, y)</code> (one person is loved by everyone).</p>
+<h3 id="sets-relations-and-functions">Sets, Relations and Functions</h3>
+<ul>
+<li><code>|A ∪ B| = |A| + |B| − |A ∩ B|</code>. Power set of an n-element set has <code>2ⁿ</code> elements.</li>
+<li>A <strong>relation</strong> on a set can be reflexive, symmetric, antisymmetric or transitive. An <strong>equivalence relation</strong> is reflexive + symmetric + transitive and splits the set into classes. A <strong>partial order</strong> is reflexive + antisymmetric + transitive.</li>
+<li>Number of relations from A to B: <code>2^(|A|·|B|)</code>.</li>
+<li>A function is <strong>injective</strong> (one-one), <strong>surjective</strong> (onto) or <strong>bijective</strong> (both). Number of functions from A to B: <code>|B|^|A|</code>. Number of bijections between two n-element sets: <code>n!</code>.</li>
+</ul>
+<h3 id="combinatorics">Combinatorics</h3>
+<ul>
+<li><strong>Rule of product:</strong> independent choices multiply.</li>
+<li><strong>Permutations:</strong> <code>P(n, r) = n! / (n − r)!</code> (order matters). <strong>Combinations:</strong> <code>C(n, r) = n! / (r!(n − r)!)</code>.</li>
+<li>Arrangements of n items with repeats: <code>n! / (n₁! n₂! …)</code>.</li>
+<li>Selecting r items from n types with repetition: <code>C(n + r − 1, r)</code>.</li>
+<li><strong>Pigeonhole principle:</strong> putting more than <code>k·m</code> items into m boxes puts more than k in some box.</li>
+<li><strong>Recurrences:</strong> Fibonacci <code>F(n) = F(n−1) + F(n−2)</code>. Solve linear ones with the characteristic equation.</li>
+</ul>
+<h3 id="graph-theory">Graph Theory</h3>
+<p>A graph has vertices and edges.</p>
+<ul>
+<li><strong>Handshaking lemma:</strong> the sum of degrees = <code>2 × number of edges</code>.</li>
+<li>A <strong>tree</strong> with n vertices has <code>n − 1</code> edges and no cycle. A connected graph with n vertices needs at least <code>n − 1</code> edges.</li>
+<li><strong>Complete graph</strong> Kₙ has <code>n(n−1)/2</code> edges.</li>
+<li><strong>Euler circuit</strong> exists if the graph is connected and every vertex has even degree. <strong>Hamiltonian</strong> cycles have no simple test.</li>
+<li>A graph is <strong>planar</strong> if it can be drawn without crossing edges: <code>v − e + f = 2</code>. Chromatic number of a planar graph is at most 4.</li>
+<li>A bipartite graph has no odd cycle and chromatic number 2.</li>
+</ul>
+<h3 id="groups-and-lattices">Groups and Lattices</h3>
+<p>A <strong>group</strong> is a set with an operation that is closed, associative, has an identity and has inverses. If it is also commutative it is <strong>abelian</strong>. Lagrange’s theorem: the order of a subgroup divides the order of the group.</p>
+<p>A <strong>lattice</strong> is a partial order where every pair has a least upper bound (join) and greatest lower bound (meet). A <strong>Boolean algebra</strong> is a complemented, distributive lattice; the divisors of a number with distinct prime factors form one. The Euclidean algorithm gives the gcd quickly:</p>
+<div class="walk" data-walk="gcd"></div>
+<h2 id="engineering-mathematics">Engineering Mathematics</h2>
+<img src="/blog/gate-cs/banner-engmath.svg" alt="Engineering Mathematics section banner" width="600" height="120" loading="lazy" decoding="async">
+<h3 id="linear-algebra">Linear Algebra</h3>
+<ul>
+<li>A system <code>Ax = b</code> has a unique solution if <code>rank(A) = rank([A|b]) = n</code>, infinitely many if the ranks are equal but below n, and none if they differ.</li>
+<li><strong>Determinant:</strong> <code>det(AB) = det(A)·det(B)</code>. A matrix is invertible if and only if <code>det ≠ 0</code>.</li>
+<li><strong>Eigenvalues</strong> λ satisfy <code>det(A − λI) = 0</code>. Their sum is the trace and their product is the determinant.</li>
+<li>For a triangular matrix the eigenvalues are the diagonal entries. The eigenvalues of <code>A⁻¹</code> are <code>1/λ</code>.</li>
+<li>Rank + nullity = number of columns.</li>
+</ul>
+<h3 id="calculus">Calculus</h3>
+<ul>
+<li><strong>Limits:</strong> use L’Hôpital’s rule for 0/0 or ∞/∞.</li>
+<li><strong>Maxima and minima:</strong> set <code>f'(x) = 0</code>; if <code>f''(x) > 0</code> it is a minimum, if <code>&#x3C; 0</code> a maximum.</li>
+<li><strong>Mean value theorem:</strong> <code>f'(c) = (f(b) − f(a)) / (b − a)</code> for some c in (a, b).</li>
+<li>Useful integrals: <code>∫xⁿ dx = xⁿ⁺¹/(n+1)</code>, <code>∫eˣ dx = eˣ</code>, <code>∫(1/x) dx = ln x</code>.</li>
+<li>A series converges if the ratio of consecutive terms tends to a value below 1.</li>
+</ul>
+<h3 id="probability">Probability</h3>
+<ul>
+<li><code>P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</code>. For independent events <code>P(A ∩ B) = P(A)·P(B)</code>.</li>
+<li><strong>Conditional probability:</strong> <code>P(A|B) = P(A ∩ B) / P(B)</code>.</li>
+<li><strong>Bayes’ theorem:</strong> <code>P(A|B) = P(B|A)·P(A) / P(B)</code>.</li>
+<li><strong>Expectation:</strong> <code>E[X] = Σ x·P(x)</code>. <code>Var(X) = E[X²] − (E[X])²</code>.</li>
+</ul>
+<p>Example: a test is 99% accurate for a condition affecting 1% of people. A positive result means a true case with probability <code>0.99·0.01 / (0.99·0.01 + 0.01·0.99) = 50%</code>, not 99%.</p>
+<h3 id="statistics-and-distributions">Statistics and Distributions</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Distribution</th><th>Mean</th><th>Variance</th></tr></thead><tbody><tr><td>Bernoulli(p)</td><td>p</td><td>p(1−p)</td></tr><tr><td>Binomial(n, p)</td><td>np</td><td>np(1−p)</td></tr><tr><td>Poisson(λ)</td><td>λ</td><td>λ</td></tr><tr><td>Uniform(a, b)</td><td>(a+b)/2</td><td>(b−a)²/12</td></tr><tr><td>Exponential(λ)</td><td>1/λ</td><td>1/λ²</td></tr></tbody></table>
+<img src="/blog/gate-da/normal-curve.svg" alt="Bell curve with the 68, 95 and 99.7 percent bands" width="600" height="262" loading="lazy" decoding="async">
+<p>The normal distribution is symmetric about its mean μ. About 68% of values fall within one standard deviation σ, 95% within two and 99.7% within three. Mean, median and mode are equal.</p>
+<h2 id="theory-of-computation">Theory of Computation</h2>
+<img src="/blog/gate-cs/banner-toc.svg" alt="Theory of Computation section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>What can be computed at all, and by which kind of machine.</p>
+<h3 id="finite-automata">Finite Automata</h3>
+<p>A <strong>DFA</strong> has a finite set of states, an alphabet, one transition per state per symbol, a start state and accepting states. It reads a string and accepts if it ends in an accepting state.</p>
+<img src="/blog/gate-cs/dfa.svg" alt="State diagram of a DFA that tracks whether the number of 1s is even" width="600" height="262" loading="lazy" decoding="async">
+<p>An <strong>NFA</strong> may have several choices (or none) for a symbol and ε-moves. Every NFA converts to an equivalent DFA by subset construction, with up to <code>2ⁿ</code> states. Both accept exactly the <strong>regular languages</strong>. Step through a DFA run below:</p>
+<div class="walk" data-walk="dfa"></div>
+<h3 id="regular-expressions-and-languages">Regular Expressions and Languages</h3>
+<p>Regular expressions use union (<code>+</code> or <code>|</code>), concatenation and star (<code>*</code>). Regular languages are closed under union, intersection, complement, concatenation, star and reversal.</p>
+<p>The <strong>pumping lemma</strong> proves a language is <em>not</em> regular: any long enough string can be split <code>xyz</code> with <code>|xy| ≤ p</code>, <code>|y| ≥ 1</code> and <code>xyⁱz</code> in the language for all i. <code>{aⁿbⁿ}</code> fails, so it is not regular. Minimising a DFA merges equivalent states.</p>
+<h3 id="context-free-grammars-and-pda">Context-Free Grammars and PDA</h3>
+<p>A <strong>context-free grammar</strong> has productions <code>A → α</code>. A <strong>pushdown automaton</strong> is a finite automaton with a stack, and it accepts exactly the context-free languages. <code>{aⁿbⁿ}</code> is context-free: push for each <code>a</code>, pop for each <code>b</code>.</p>
+<ul>
+<li>Closed under union, concatenation and star; <strong>not</strong> closed under intersection or complement.</li>
+<li>A grammar is <strong>ambiguous</strong> if a string has two parse trees. Deterministic PDAs are strictly weaker than non-deterministic ones.</li>
+<li>Not context-free: <code>{aⁿbⁿcⁿ}</code> and <code>{ww}</code>.</li>
+</ul>
+<h3 id="turing-machines">Turing Machines</h3>
+<p>A Turing machine has an infinite tape, a head and a finite control. It recognises the <strong>recursively enumerable</strong> languages; if it always halts it <strong>decides</strong> a <strong>recursive</strong> language. The Chomsky hierarchy, from weakest to strongest:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Type</th><th>Language class</th><th>Machine</th></tr></thead><tbody><tr><td>3</td><td>Regular</td><td>Finite automaton</td></tr><tr><td>2</td><td>Context-free</td><td>Pushdown automaton</td></tr><tr><td>1</td><td>Context-sensitive</td><td>Linear bounded automaton</td></tr><tr><td>0</td><td>Recursively enumerable</td><td>Turing machine</td></tr></tbody></table>
+<h3 id="decidability">Decidability</h3>
+<p>The <strong>halting problem</strong> is undecidable: no algorithm can tell for every program and input whether it halts. By <strong>Rice’s theorem</strong>, every non-trivial property of what a program computes is undecidable. Recursive languages are closed under complement; recursively enumerable languages are not. A language is recursive if and only if both it and its complement are recursively enumerable.</p>
+<h2 id="compiler-design">Compiler Design</h2>
+<img src="/blog/gate-cs/banner-compiler.svg" alt="Compiler Design section banner" width="600" height="120" loading="lazy" decoding="async">
+<h3 id="phases-of-a-compiler">Phases of a Compiler</h3>
+<img src="/blog/gate-cs/compiler.svg" alt="The five compiler phases from lexical analysis to code generation" width="600" height="210" loading="lazy" decoding="async">
+<p>Source code goes through lexical analysis (tokens), syntax analysis (parse tree), semantic analysis (type checks), intermediate code, optimisation and code generation. A <strong>symbol table</strong> and error handler are used by every phase. The front end depends on the source language; the back end depends on the target machine.</p>
+<h3 id="lexical-analysis">Lexical Analysis</h3>
+<p>The lexer turns characters into tokens (identifiers, keywords, numbers, operators). Each token type is described by a regular expression and recognised by a DFA. It follows the <strong>longest match</strong> rule and, for ties, the rule listed first. Example: <code>if</code> is a keyword, but <code>iffy</code> is an identifier.</p>
+<h3 id="parsing">Parsing</h3>
+<ul>
+<li><strong>Top-down (LL(1)):</strong> builds the tree from the root. Needs a grammar without left recursion and left factoring. Uses <code>FIRST</code> and <code>FOLLOW</code> sets to fill a parsing table.</li>
+<li><strong>Bottom-up (LR):</strong> shifts tokens onto a stack and reduces by productions. Power order: <code>LR(0) &#x3C; SLR(1) &#x3C; LALR(1) &#x3C; LR(1)</code>. LR(1) handles the most grammars.</li>
+<li><strong>Operator-precedence</strong> parsers work for grammars with no ε-productions and no two adjacent non-terminals.</li>
+<li>Shift-reduce conflicts appear when the parser can both shift and reduce.</li>
+</ul>
+<h3 id="syntax-directed-translation">Syntax-Directed Translation</h3>
+<p>Attach rules to grammar productions to compute values. An <strong>S-attributed</strong> definition uses only synthesised attributes (computed from children), so it suits bottom-up parsing. An <strong>L-attributed</strong> one also allows inherited attributes from the left siblings and parent. Intermediate code forms include three-address code, quadruples and triples.</p>
+<h3 id="code-optimisation-and-generation">Code Optimisation and Generation</h3>
+<ul>
+<li><strong>Local:</strong> constant folding (<code>2*3 → 6</code>), strength reduction (<code>x*2 → x+x</code>), dead-code elimination, common sub-expression elimination.</li>
+<li><strong>Basic blocks and flow graphs:</strong> a basic block has one entry and one exit with no jumps inside. Optimisations such as loop-invariant code motion work on loops.</li>
+<li><strong>Register allocation</strong> is graph colouring. <strong>Liveness analysis</strong> finds where a variable is still needed.</li>
+</ul>
+<h2 id="computer-organization-and-architecture">Computer Organization and Architecture</h2>
+<img src="/blog/gate-cs/banner-coa.svg" alt="Computer Organization section banner" width="600" height="120" loading="lazy" decoding="async">
+<h3 id="number-representation-and-arithmetic">Number Representation and Arithmetic</h3>
+<p><strong>IEEE 754 single precision</strong> uses 32 bits: 1 sign, 8 exponent (bias 127) and 23 mantissa bits. Value = <code>(−1)ˢ × 1.m × 2^(e − 127)</code>. Double precision uses 1 + 11 (bias 1023) + 52 bits.</p>
+<p>Example: <code>−6.5 = −110.1₂ = −1.101 × 2²</code>. Sign 1, exponent 2 + 127 = 129 = <code>10000001</code>, mantissa <code>101000…0</code>.</p>
+<p>Overflow in signed addition happens when two numbers with the same sign give a result with the opposite sign. Booth’s algorithm multiplies signed numbers using shifts and adds.</p>
+<h3 id="instruction-set-and-addressing-modes">Instruction Set and Addressing Modes</h3>
+<ul>
+<li><strong>Instruction formats:</strong> zero-, one-, two- and three-address.</li>
+<li><strong>Addressing modes:</strong> immediate (operand in the instruction), direct, indirect, register, register indirect, indexed, base-register, relative and stack.</li>
+<li><strong>RISC</strong> has fixed-length instructions, load/store only memory access and many registers. <strong>CISC</strong> has complex, variable-length instructions.</li>
+<li>Effective address with indexing = <code>base + index</code>; with PC-relative = <code>PC + offset</code>.</li>
+</ul>
+<h3 id="pipelining">Pipelining</h3>
+<p>A pipeline overlaps instruction stages (fetch, decode, execute, memory, write-back). With k stages and n instructions:</p>
+<p><code>Time = (k + n − 1) × cycle</code>, <code>Speed-up = n·k / (k + n − 1)</code>, which tends to k for large n.</p>
+<p><strong>Hazards</strong> stop the ideal flow: structural (shared resource), data (RAW, WAR, WAW) and control (branches). They are reduced by forwarding, stalls and branch prediction.</p>
+<h3 id="memory-hierarchy-and-cache">Memory Hierarchy and Cache</h3>
+<img src="/blog/gate-cs/memory-hierarchy.svg" alt="Pyramid showing registers, cache, main memory and disk" width="600" height="240" loading="lazy" decoding="async">
+<ul>
+<li><strong>Average access time</strong> = <code>h × T_cache + (1 − h) × T_memory</code> (simple model).</li>
+<li><strong>Mapping:</strong> direct (block mod number of lines), fully associative and k-way set associative.</li>
+<li>For a cache, the address splits into <code>tag | index | offset</code>. Offset bits = <code>log₂(block size)</code>; index bits = <code>log₂(number of sets)</code>.</li>
+<li><strong>Misses:</strong> compulsory, capacity and conflict. Write policies: write-through and write-back.</li>
+</ul>
+<h3 id="io-and-dma">I/O and DMA</h3>
+<ul>
+<li><strong>Programmed I/O:</strong> the CPU keeps checking the device (wasteful). <strong>Interrupt-driven:</strong> the device signals when ready.</li>
+<li><strong>DMA</strong> moves a block of data between a device and memory without the CPU copying each word. The CPU only sets it up and is interrupted at the end. Cycle stealing takes a bus cycle from the CPU when needed.</li>
+<li>Disk access time = seek + rotational latency + transfer time.</li>
+</ul>
+<h2 id="database-management-systems">Database Management Systems</h2>
+<img src="/blog/gate-cs/banner-dbms.svg" alt="Database Management section banner" width="600" height="120" loading="lazy" decoding="async">
+<h3 id="er-model">ER Model</h3>
+<img src="/blog/gate-cs/er-diagram.svg" alt="ER diagram of Student enrolling in Course" width="600" height="296" loading="lazy" decoding="async">
+<p>Entities become tables, attributes become columns and relationships join entities. Cardinality is 1:1, 1:N or M:N. An M:N relationship becomes its own table holding both keys. A <strong>weak entity</strong> has no key of its own and depends on an owner entity. Rules of thumb: a 1:N relationship adds the “one” side’s key to the “many” side’s table.</p>
+<h3 id="relational-algebra-and-sql">Relational Algebra and SQL</h3>
+<p>Core operators: selection <code>σ</code>, projection <code>π</code>, union, difference, Cartesian product <code>×</code>, join <code>⋈</code>, rename <code>ρ</code>. Division answers “for all” queries.</p>
+<pre><code class="language-sql">SELECT dept, COUNT(*) AS n, AVG(salary) AS avg_pay
+FROM employee
+WHERE salary > 20000
+GROUP BY dept
+HAVING COUNT(*) > 2
+ORDER BY avg_pay DESC;
+</code></pre>
+<p><code>WHERE</code> filters rows before grouping; <code>HAVING</code> filters groups after. A <code>LEFT JOIN</code> keeps all rows from the left table. A correlated sub-query refers to the outer query. <code>NULL</code> comparisons are never true; use <code>IS NULL</code>.</p>
+<h3 id="normalisation">Normalisation</h3>
+<p>Functional dependency <code>X → Y</code> means X determines Y. A <strong>candidate key</strong> is a minimal set whose closure is all attributes.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Normal form</th><th>Condition</th></tr></thead><tbody><tr><td>1NF</td><td>Atomic values only</td></tr><tr><td>2NF</td><td>1NF + no partial dependency on part of a key</td></tr><tr><td>3NF</td><td>2NF + for every <code>X → A</code>, X is a superkey or A is a prime attribute</td></tr><tr><td>BCNF</td><td>For every <code>X → A</code>, X is a superkey</td></tr></tbody></table>
+<p>BCNF is stricter than 3NF. A <strong>lossless-join</strong> decomposition can be rebuilt without spurious tuples; <strong>dependency preserving</strong> keeps every FD checkable. 3NF can always have both; BCNF cannot always keep dependencies.</p>
+<h3 id="transactions-and-concurrency">Transactions and Concurrency</h3>
+<p><strong>ACID:</strong> atomicity, consistency, isolation, durability. Schedules are <strong>conflict serializable</strong> if the precedence graph has no cycle. <strong>Two-phase locking</strong> (grow, then shrink) guarantees serializability but may deadlock. Isolation anomalies: dirty read, non-repeatable read, phantom read. Recovery uses logs (undo/redo) and checkpoints.</p>
+<h3 id="indexing-and-b-trees">Indexing and B+ Trees</h3>
+<p>An index speeds up lookups at the cost of storage and slower writes. A <strong>B+ tree</strong> keeps keys sorted in leaves linked together, so range queries are fast; all leaves are at the same depth.</p>
+<ul>
+<li>For order p (max p pointers per node), an internal node holds at most <code>p − 1</code> keys. Height is about <code>log_p(N)</code>.</li>
+<li>Dense index: an entry for every record. Sparse index: an entry per block.</li>
+<li>Hashing gives O(1) equality lookups but no range scans.</li>
+</ul>
+<h2 id="operating-systems">Operating Systems</h2>
+<img src="/blog/gate-cs/banner-os.svg" alt="Operating Systems section banner" width="600" height="120" loading="lazy" decoding="async">
+<h3 id="processes-and-threads">Processes and Threads</h3>
+<img src="/blog/gate-cs/process-states.svg" alt="State diagram of a process life cycle" width="600" height="284" loading="lazy" decoding="async">
+<p>A <strong>process</strong> is a program in execution with its own address space. A <strong>thread</strong> is a unit of execution inside a process; threads share code, data and files but have separate stacks and registers, so switching between them is cheaper. The OS keeps each process’s state in a <strong>PCB</strong> and saves and restores it during a <strong>context switch</strong>.</p>
+<h3 id="cpu-scheduling">CPU Scheduling</h3>
+<p>Key times: <code>Turnaround = Completion − Arrival</code>, <code>Waiting = Turnaround − Burst</code>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Algorithm</th><th>Idea</th><th>Note</th></tr></thead><tbody><tr><td>FCFS</td><td>First come, first served</td><td>Convoy effect</td></tr><tr><td>SJF</td><td>Shortest burst first</td><td>Minimum average waiting time; may starve long jobs</td></tr><tr><td>SRTF</td><td>Pre-emptive SJF</td><td></td></tr><tr><td>Round Robin</td><td>Fixed time quantum</td><td>Good response time</td></tr><tr><td>Priority</td><td>Highest priority first</td><td>Aging prevents starvation</td></tr></tbody></table>
+<p>Step through FCFS for three processes arriving together with bursts 5, 3 and 8:</p>
+<div class="walk" data-walk="fcfs"></div>
+<h3 id="synchronisation-and-deadlocks">Synchronisation and Deadlocks</h3>
+<p>A <strong>race condition</strong> happens when the result depends on the order of access to shared data. A solution to the critical-section problem needs mutual exclusion, progress and bounded waiting. Tools: locks, <strong>semaphores</strong> (<code>wait(S)</code>/<code>signal(S)</code>) and monitors. Classic problems: producer-consumer, readers-writers, dining philosophers.</p>
+<p><strong>Deadlock needs all four:</strong> mutual exclusion, hold and wait, no pre-emption and circular wait. Break any one to prevent it. The <strong>banker’s algorithm</strong> avoids deadlock by granting a request only if the system stays in a safe state.</p>
+<h3 id="memory-management-and-paging">Memory Management and Paging</h3>
+<img src="/blog/gate-cs/paging.svg" alt="Page table mapping page numbers to frame numbers" width="600" height="290" loading="lazy" decoding="async">
+<ul>
+<li><strong>Paging</strong> splits memory into equal frames; logical address = <code>(page, offset)</code>. Number of page-table entries = <code>logical space / page size</code>.</li>
+<li>A <strong>TLB</strong> caches translations. Effective access time = <code>h·(t_tlb + t_mem) + (1 − h)·(t_tlb + 2·t_mem)</code> for a single-level table.</li>
+<li><strong>Virtual memory</strong> uses page faults to load pages on demand. Page-replacement: FIFO (can show Belady’s anomaly), LRU and optimal. <strong>Thrashing</strong> is when the system spends more time swapping than running.</li>
+</ul>
+<h3 id="file-systems-and-disk-scheduling">File Systems and Disk Scheduling</h3>
+<p>File allocation: contiguous (fast, fragments), linked (no random access) and indexed (inode with direct and indirect blocks). With a block size B and pointer size P, one indirect block holds <code>B / P</code> pointers.</p>
+<p>Disk scheduling decides head movement: FCFS, SSTF (shortest seek, may starve), SCAN (elevator) and C-SCAN. Total head movement is the sum of the absolute differences between successive cylinders.</p>
+<h2 id="computer-networks">Computer Networks</h2>
+<img src="/blog/gate-cs/banner-cn.svg" alt="Computer Networks section banner" width="600" height="120" loading="lazy" decoding="async">
+<h3 id="layers-and-models">Layers and Models</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>OSI layer</th><th>TCP/IP layer</th><th>Examples</th><th>Data unit</th></tr></thead><tbody><tr><td>Application, Presentation, Session</td><td>Application</td><td>HTTP, DNS, SMTP</td><td>Message</td></tr><tr><td>Transport</td><td>Transport</td><td>TCP, UDP</td><td>Segment</td></tr><tr><td>Network</td><td>Internet</td><td>IP, ICMP</td><td>Packet</td></tr><tr><td>Data link</td><td>Link</td><td>Ethernet, Wi-Fi</td><td>Frame</td></tr><tr><td>Physical</td><td>Link</td><td>Cables, signals</td><td>Bits</td></tr></tbody></table>
+<p>Each layer adds its own header to the data from above (encapsulation). Transmission delay = <code>L / R</code>; propagation delay = <code>distance / speed</code>.</p>
+<h3 id="data-link-and-mac">Data Link and MAC</h3>
+<ul>
+<li><strong>Error detection:</strong> parity, checksum, CRC. CRC divides by a generator polynomial and appends the remainder.</li>
+<li><strong>Flow control:</strong> stop-and-wait efficiency = <code>1 / (1 + 2a)</code> where <code>a = propagation time / transmission time</code>. Sliding window (Go-Back-N, Selective Repeat) reaches <code>min(1, N / (1 + 2a))</code>.</li>
+<li><strong>Access methods:</strong> pure ALOHA peaks at ~18.4% and slotted ALOHA at ~36.8%. CSMA/CD (Ethernet) needs a minimum frame time of <code>2 × propagation delay</code>.</li>
+<li>Switches learn MAC addresses; hubs repeat to everyone.</li>
+</ul>
+<h3 id="ip-addressing-and-routing">IP Addressing and Routing</h3>
+<p>An IPv4 address has 32 bits. With CIDR <code>a.b.c.d/n</code>, the first n bits are the network and the rest identify hosts: usable hosts = <code>2^(32−n) − 2</code>. Example: <code>/26</code> gives <code>2⁶ − 2 = 62</code> hosts. Subnet masks and longest-prefix matching decide where a packet goes.</p>
+<p>Routing: <strong>distance vector</strong> (Bellman-Ford, RIP, has count-to-infinity) and <strong>link state</strong> (Dijkstra, OSPF). <strong>NAT</strong> lets many private addresses share one public address. IPv6 uses 128-bit addresses.</p>
+<h3 id="tcp-and-udp">TCP and UDP</h3>
+<img src="/blog/gate-cs/tcp-handshake.svg" alt="Sequence diagram of the TCP three-way handshake" width="600" height="320" loading="lazy" decoding="async">
+<p>TCP is connection-oriented and reliable: sequence numbers, acknowledgements, retransmission, flow control (receiver window) and congestion control. UDP is connectionless and has no guarantees but is faster. <strong>Congestion control:</strong> slow start grows the window exponentially until the threshold, then congestion avoidance grows it by 1 segment per RTT; on loss the threshold halves. Throughput ≈ <code>window / RTT</code>.</p>
+<h3 id="application-layer-protocols">Application Layer Protocols</h3>
+<ul>
+<li><strong>HTTP</strong> (port 80) is request-response and stateless; HTTPS (443) adds TLS. <strong>DNS</strong> (53) turns names into IP addresses. <strong>SMTP</strong> (25) sends mail; <strong>POP3</strong> and <strong>IMAP</strong> read it. <strong>FTP</strong> (21) transfers files; <strong>DHCP</strong> hands out IP addresses automatically.</li>
+<li>Persistent HTTP reuses one connection for several objects; non-persistent opens a new one each time.</li>
+</ul>
+<h2 id="data-structures-and-algorithms">Data Structures and Algorithms</h2>
+<img src="/blog/gate-cs/banner-dsa.svg" alt="Data Structures and Algorithms section banner" width="600" height="120" loading="lazy" decoding="async">
+<h3 id="complexity-and-recurrences">Complexity and Recurrences</h3>
+<p>Big-O is an upper bound, Ω a lower bound and Θ a tight bound. Order of growth: <code>1 &#x3C; log n &#x3C; n &#x3C; n log n &#x3C; n² &#x3C; n³ &#x3C; 2ⁿ &#x3C; n!</code>.</p>
+<p><strong>Master theorem</strong> for <code>T(n) = a·T(n/b) + f(n)</code>: compare <code>f(n)</code> with <code>n^(log_b a)</code>. If f is smaller, <code>T = Θ(n^(log_b a))</code>; if equal, <code>Θ(n^(log_b a) · log n)</code>; if larger (and regular), <code>Θ(f(n))</code>. Example: merge sort <code>T(n) = 2T(n/2) + n</code> gives <code>Θ(n log n)</code>.</p>
+<h3 id="arrays-stacks-queues-and-linked-lists">Arrays, Stacks, Queues and Linked Lists</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Structure</th><th>Access</th><th>Insert/delete at end</th><th>Notes</th></tr></thead><tbody><tr><td>Array</td><td>O(1)</td><td>O(1) at end</td><td>Fixed size</td></tr><tr><td>Linked list</td><td>O(n)</td><td>O(1) at head</td><td>No shifting</td></tr><tr><td>Stack</td><td></td><td>O(1)</td><td>LIFO; undo, recursion, bracket matching</td></tr><tr><td>Queue</td><td></td><td>O(1)</td><td>FIFO; BFS, scheduling</td></tr></tbody></table>
+<p>A stack evaluates postfix expressions: push operands, and on an operator pop two, apply it and push the result. A queue using two stacks gives amortised O(1) operations.</p>
+<h3 id="trees-and-bst">Trees and BST</h3>
+<img src="/blog/gate-cs/bst-inorder.svg" alt="A binary search tree lighting up in sorted order during inorder traversal" width="600" height="332" loading="lazy" decoding="async">
+<ul>
+<li>A binary tree with n nodes has height between <code>⌊log₂ n⌋</code> and <code>n − 1</code>. A full binary tree with <code>L</code> leaves has <code>L − 1</code> internal nodes with two children.</li>
+<li>A <strong>BST</strong> keeps left &#x3C; root &#x3C; right. Search, insert and delete are O(height). Inorder traversal gives sorted order.</li>
+<li><strong>AVL trees</strong> keep the height difference of subtrees at most 1, so operations stay O(log n).</li>
+<li>From a preorder and inorder sequence you can rebuild the unique tree.</li>
+</ul>
+<h3 id="hashing-and-heaps">Hashing and Heaps</h3>
+<ul>
+<li><strong>Hashing:</strong> a hash function maps keys to slots. Collisions are handled by chaining or open addressing (linear probing, quadratic probing, double hashing). Load factor <code>α = n / m</code>. Expected successful search with chaining ≈ <code>1 + α/2</code>.</li>
+<li>A <strong>binary heap</strong> is a complete tree where each parent is ≥ (max-heap) or ≤ (min-heap) its children. Insert and extract are O(log n); building a heap is O(n). Heap sort is O(n log n) and in place.</li>
+</ul>
+<h3 id="sorting-and-searching">Sorting and Searching</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Algorithm</th><th>Best</th><th>Average</th><th>Worst</th><th>Stable</th></tr></thead><tbody><tr><td>Bubble / Insertion</td><td>n</td><td>n²</td><td>n²</td><td>Yes</td></tr><tr><td>Selection</td><td>n²</td><td>n²</td><td>n²</td><td>No</td></tr><tr><td>Merge</td><td>n log n</td><td>n log n</td><td>n log n</td><td>Yes</td></tr><tr><td>Quick</td><td>n log n</td><td>n log n</td><td>n²</td><td>No</td></tr><tr><td>Heap</td><td>n log n</td><td>n log n</td><td>n log n</td><td>No</td></tr></tbody></table>
+<p>Comparison sorting needs at least <code>Ω(n log n)</code> comparisons. Binary search halves the range each step, so it takes O(log n) on sorted data:</p>
+<div class="walk" data-walk="binary-search"></div>
+<h3 id="graph-algorithms">Graph Algorithms</h3>
+<ul>
+<li><strong>BFS</strong> (queue) finds shortest paths in unweighted graphs; <strong>DFS</strong> (stack/recursion) gives discovery/finish times and topological order. Both are O(V + E) with adjacency lists.</li>
+<li><strong>Dijkstra</strong> finds single-source shortest paths with non-negative weights: O((V + E) log V) with a heap. <strong>Bellman-Ford</strong> allows negative edges in O(VE). <strong>Floyd-Warshall</strong> gives all pairs in O(V³).</li>
+<li><strong>Minimum spanning tree:</strong> Kruskal (sort edges, union-find) and Prim (grow from a vertex). Both give the same total weight.</li>
+</ul>
+<h3 id="greedy-and-dynamic-programming">Greedy and Dynamic Programming</h3>
+<p>A <strong>greedy</strong> algorithm picks the locally best choice (Huffman coding, activity selection, fractional knapsack). <strong>Dynamic programming</strong> solves overlapping subproblems once and stores them. Use it when a problem has optimal substructure: 0/1 knapsack, longest common subsequence, matrix-chain multiplication, edit distance.</p>
+<p>LCS recurrence: <code>L[i][j] = L[i−1][j−1] + 1</code> if the characters match, else <code>max(L[i−1][j], L[i][j−1])</code>. Time and space are O(mn).</p>
+<h2 id="general-aptitude">General Aptitude</h2>
+<img src="/blog/gate-cs/banner-aptitude.svg" alt="General Aptitude section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>General Aptitude carries 15 marks and is the quickest place to score. See the <a href="/gate/">practice hub</a> for questions.</p>
+<h3 id="verbal-ability">Verbal Ability</h3>
+<p>Expect sentence completion, word meaning, grammar (tenses, subject-verb agreement, articles), synonyms/antonyms, sentence rearrangement and reading comprehension. Read the whole passage once, then answer from the text, not from outside knowledge. Eliminate options that are too extreme (“always”, “never”).</p>
+<h3 id="quantitative-aptitude">Quantitative Aptitude</h3>
+<p>Percentages, ratio and proportion, time-speed-distance, time and work, profit and loss, averages, mixtures, number series, permutation and probability basics. Shortcuts: <code>successive change a% then b% = a + b + ab/100</code>; <code>average speed over equal distances = 2xy/(x + y)</code>; <code>work = rate × time</code> and rates add.</p>
+<h3 id="analytical-reasoning">Analytical Reasoning</h3>
+<p>Seating arrangements, directions, blood relations, coding-decoding, syllogisms, data interpretation (tables and charts) and spatial or pattern questions. Draw the arrangement as you read each clue and keep a table for data questions.</p>
+<h2 id="practice-and-notes">Practice and Notes</h2>
+<img src="/blog/gate-cs/banner-practice.svg" alt="Practice and Notes section banner" width="600" height="120" loading="lazy" decoding="async">
+<h3 id="syllabus-and-exam-pattern">Syllabus and Exam Pattern</h3>
+<p>The GATE CS syllabus has these parts: Engineering Mathematics (discrete mathematics, linear algebra, calculus, probability), Digital Logic, Computer Organization and Architecture, Programming and Data Structures, Algorithms, Theory of Computation, Compiler Design, Operating System, Databases and Computer Networks, plus General Aptitude. Always check the official syllabus released by the organising institute for the year you are writing.</p>
+<h3 id="practice">Practice</h3>
+<ul>
+<li>Take the <a href="/gate/">GATE practice sets and previous-year papers</a> on this site.</li>
+<li>Try a practice test after each subject. Wrong answers show an explanation.</li>
+<li>Plan: finish one subject, then solve 20 to 30 questions on it before moving on. Revise weak topics every week and take a full mock test in the last month.</li>
+</ul>
+<h3 id="last-minute-notes">Last Minute Notes</h3>
+<p>Quick revision list for the last week:</p>
+<ul>
+<li><strong>Logic:</strong> NAND/NOR are universal; full adder <code>Sum = A⊕B⊕Cin</code>; 2’s complement range <code>−2^(n−1)</code> to <code>2^(n−1)−1</code>.</li>
+<li><strong>Maths:</strong> sum of degrees = 2E; <code>C(n,r) = n!/(r!(n−r)!)</code>; eigenvalue sum = trace, product = determinant; <code>P(A|B) = P(B|A)P(A)/P(B)</code>.</li>
+<li><strong>TOC:</strong> DFA ≡ NFA ≡ regex; CFL not closed under intersection and complement; halting problem is undecidable.</li>
+<li><strong>Compiler:</strong> LR(1) is the most powerful; S-attributed uses only synthesised attributes.</li>
+<li><strong>COA:</strong> pipeline speed-up → k; AMAT = <code>h·Tc + (1−h)·Tm</code>; IEEE 754 single: 1 + 8 + 23, bias 127.</li>
+<li><strong>DBMS:</strong> 3NF is always lossless and dependency preserving; BCNF needn’t preserve dependencies; B+ tree height ≈ log_p N.</li>
+<li><strong>OS:</strong> deadlock needs all four conditions; waiting = turnaround − burst; Belady’s anomaly occurs in FIFO.</li>
+<li><strong>CN:</strong> hosts in a /n block = <code>2^(32−n) − 2</code>; stop-and-wait efficiency = <code>1/(1+2a)</code>; slotted ALOHA max 36.8%.</li>
+<li><strong>DSA:</strong> master theorem; merge sort Θ(n log n) stable; Dijkstra needs non-negative weights; Kruskal/Prim give the MST.</li>
+</ul>  </div> </div> </article> </div> </div> </div>  <script type="module" src="/_astro/ReadingShell.astro_astro_type_script_index_0_lang.C6I7gDun.js"></script> <script type="application/json" id="guide-walks">{"gcd":{"code":"def gcd(a, b):\n    while b != 0:\n        a, b = b, a % b\n    return a\nprint(gcd(48, 18))","steps":[{"line":5,"note":"gcd(48, 18) is called. Euclid's idea: gcd(a, b) = gcd(b, a mod b).","vars":{"a":"48","b":"18"},"out":""},{"line":2,"note":"b is 18, not 0, so the loop runs.","vars":{"a":"48","b":"18"},"out":""},{"line":3,"note":"New pair: a = 18 and b = 48 mod 18 = 12.","vars":{"a":"18","b":"12"},"out":""},{"line":3,"note":"b is 12, so go again: a = 12 and b = 18 mod 12 = 6.","vars":{"a":"12","b":"6"},"out":""},{"line":3,"note":"Once more: a = 6 and b = 12 mod 6 = 0.","vars":{"a":"6","b":"0"},"out":""},{"line":2,"note":"b is now 0, so the loop stops.","vars":{"a":"6","b":"0"},"out":""},{"line":4,"note":"The gcd is the last non-zero value, a = 6.","vars":{"a":"6","b":"0"},"out":"6"}]},"dfa":{"code":"def accepts(s):\n    state = \"q0\"\n    for ch in s:\n        if ch == \"1\":\n            state = \"q1\" if state == \"q0\" else \"q0\"\n    return state == \"q0\"\nprint(accepts(\"1011\"))","steps":[{"line":7,"note":"Feed the string 1011 to the DFA that accepts an even number of 1s.","vars":{"s":"\"1011\""},"out":""},{"line":2,"note":"Every DFA run starts in the start state q0.","vars":{"s":"\"1011\"","state":"\"q0\""},"out":""},{"line":5,"note":"Read 1: a 1 flips the state, so q0 becomes q1.","vars":{"s":"\"1011\"","ch":"\"1\"","state":"\"q1\""},"out":""},{"line":3,"note":"Read 0: a 0 is not a 1, so the state stays q1.","vars":{"s":"\"1011\"","ch":"\"0\"","state":"\"q1\""},"out":""},{"line":5,"note":"Read 1: flip again, q1 becomes q0.","vars":{"s":"\"1011\"","ch":"\"1\"","state":"\"q0\""},"out":""},{"line":5,"note":"Read the last 1: flip, q0 becomes q1.","vars":{"s":"\"1011\"","ch":"\"1\"","state":"\"q1\""},"out":""},{"line":6,"note":"The input is finished in q1. Only q0 accepts, so the answer is False (the string has three 1s).","vars":{"s":"\"1011\"","state":"\"q1\""},"out":""},{"line":7,"note":"print shows the result.","vars":{"s":"\"1011\"","state":"\"q1\""},"out":"False"}]},"fcfs":{"code":"bursts = [5, 3, 8]\ntime = 0\nwaits = []\nfor b in bursts:\n    waits.append(time)\n    time += b\nprint(waits, sum(waits) / len(waits))","steps":[{"line":1,"note":"Three processes arrive together, with CPU bursts of 5, 3 and 8.","vars":{"bursts":"[5, 3, 8]"},"out":""},{"line":2,"note":"The clock starts at 0 and the waiting times list is empty.","vars":{"bursts":"[5, 3, 8]","time":"0","waits":"[]"},"out":""},{"line":5,"note":"First process (burst 5): it starts at time 0, so it waited 0.","vars":{"b":"5","time":"0","waits":"[0]"},"out":""},{"line":6,"note":"It runs for 5, so the clock moves to 5.","vars":{"b":"5","time":"5","waits":"[0]"},"out":""},{"line":5,"note":"Second process (burst 3) starts at time 5, so its waiting time is 5.","vars":{"b":"3","time":"5","waits":"[0, 5]"},"out":""},{"line":6,"note":"The clock moves to 5 + 3 = 8.","vars":{"b":"3","time":"8","waits":"[0, 5]"},"out":""},{"line":5,"note":"Third process (burst 8) starts at time 8, so it waited 8.","vars":{"b":"8","time":"8","waits":"[0, 5, 8]"},"out":""},{"line":7,"note":"Average waiting time = (0 + 5 + 8) / 3 = 4.33.","vars":{"waits":"[0, 5, 8]","time":"16"},"out":"[0, 5, 8] 4.333333333333333"}]},"binary-search":{"code":"a = [2, 5, 8, 12, 16, 23]\nlo, hi = 0, len(a) - 1\ntarget = 16\nwhile lo <= hi:\n    mid = (lo + hi) // 2\n    if a[mid] == target:\n        print(\"found at\", mid)\n        break\n    elif a[mid] < target:\n        lo = mid + 1\n    else:\n        hi = mid - 1","steps":[{"line":2,"note":"The list is sorted. lo and hi mark the whole range, positions 0 to 5.","vars":{"a":"[2, 5, 8, 12, 16, 23]","lo":"0","hi":"5"},"out":""},{"line":3,"note":"We are looking for 16.","vars":{"lo":"0","hi":"5","target":"16"},"out":""},{"line":5,"note":"Check the middle: mid = (0 + 5) // 2 = 2, and a[2] is 8.","vars":{"lo":"0","hi":"5","target":"16","mid":"2"},"out":""},{"line":9,"note":"8 is less than 16, so the target must be in the right half.","vars":{"lo":"0","hi":"5","target":"16","mid":"2"},"out":""},{"line":10,"note":"Throw away everything up to the middle: lo = 3. One comparison removed half the list.","vars":{"lo":"3","hi":"5","target":"16","mid":"2"},"out":""},{"line":5,"note":"New middle: (3 + 5) // 2 = 4, and a[4] is 16.","vars":{"lo":"3","hi":"5","target":"16","mid":"4"},"out":""},{"line":6,"note":"a[4] equals the target, so we found it.","vars":{"lo":"3","hi":"5","target":"16","mid":"4"},"out":""},{"line":7,"note":"Only 2 comparisons were needed. Binary search takes about log2(n) steps.","vars":{"lo":"3","hi":"5","target":"16","mid":"4"},"out":"found at 4"}]}}</script> </main> <footer class="border-t border-slate-200 bg-slate-50"> <div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl ">  <div class="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5"> <div class="sm:col-span-2 lg:col-span-2"> <a href="/" class="flex items-center gap-2 font-display text-lg font-semibold text-slate-900"> <span class="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 text-white"> <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M17.7 6.3l-2.4 2.4M8.7 15.3l-2.4 2.4"/></svg> </span> PlacementClass </a> <p class="mt-4 max-w-sm text-sm text-slate-600">PlacementClass is placement prep that feels like a game — aptitude, DSA, CS fundamentals, company-wise question banks and exam-style practice for Indian campus placements. Free to start.</p> </div> <div> <h2 class="text-sm font-semibold text-slate-900">Learn</h2> <ul class="mt-4 space-y-3"> <li> <a href="/courses" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Courses </a> </li><li> <a href="/gate" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> GATE PYQ practice </a> </li><li> <a href="/jobs" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Freshers jobs </a> </li><li> <a href="/blog" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Blog </a> </li> </ul> </div><div> <h2 class="text-sm font-semibold text-slate-900">Community</h2> <ul class="mt-4 space-y-3"> <li> <a href="https://www.youtube.com/@gate_da_ai" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> YouTube channel </a> </li><li> <a href="https://t.me/+HFZxFc_4boxhOGZl" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> Telegram group </a> </li><li> <a href="https://whatsapp.com/channel/0029VbE1PfL4Y9lqbWKm8v2D" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> WhatsApp channel </a> </li><li> <a href="https://www.instagram.com/puneet.gate/" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> Instagram </a> </li><li> <a href="https://www.linkedin.com/in/puneet-kansal-b077111a" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> LinkedIn </a> </li> </ul> </div><div> <h2 class="text-sm font-semibold text-slate-900">Site</h2> <ul class="mt-4 space-y-3"> <li> <a href="/about" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> About </a> </li><li> <a href="/faq" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> FAQ </a> </li><li> <a href="/contact" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Contact </a> </li><li> <a href="/privacy" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Privacy policy </a> </li><li> <a href="/terms" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Terms of use </a> </li> </ul> </div> </div> <div class="flex flex-col items-start justify-between gap-3 border-t border-slate-200 py-6 sm:flex-row sm:items-center"> <p class="text-sm text-slate-500">© 2026 PlacementClass. All rights reserved.</p> </div>  </div> </footer>  <astro-island uid="ZLxkqa" component-url="/_astro/ToastHost.9-GZtF43.js" component-export="default" renderer-url="/_astro/client.D3UIzsV8.js" props="{}" ssr client="idle" opts="{&quot;name&quot;:&quot;ToastHost&quot;,&quot;value&quot;:true}" await-children><div role="status" aria-live="polite" class="pointer-events-none fixed inset-x-0 top-20 z-[70] flex flex-col items-center gap-2 px-4 sm:top-auto sm:bottom-4"></div><!--astro:end--></astro-island> </body></html>

@@ -1,0 +1,39 @@
+# PlacementClass — Hostinger (LiteSpeed) server config.
+# Ships with every deploy from apps/web/public/.
+
+# ---- Canonical host: force HTTPS and www ----
+RewriteEngine On
+# http → https
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://www.placementclass.com%{REQUEST_URI} [L,R=301]
+# apex → www
+RewriteCond %{HTTP_HOST} ^placementclass\.com$ [NC]
+RewriteRule ^ https://www.placementclass.com%{REQUEST_URI} [L,R=301]
+
+# ---- Custom 404 (A9) ----
+# Astro builds src/pages/404.astro to dist/404.html, but the server keeps
+# serving Hostinger's generic 404 until this line points at it.
+ErrorDocument 404 /404.html
+
+# ---- Caching ----
+# HTML must revalidate on every request (deploys become visible immediately;
+# Hostinger's CDN layer still needs a purge after deploy — see docs/A0-DESIGN.md D8).
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # Astro's hashed assets are immutable — cache for a year.
+  <If "%{REQUEST_URI} =~ m#^/_astro/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+
+  # ---- Baseline security headers (CSP arrives with the B1 checklist) ----
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# ---- Never serve the FTP deploy-action's sync-state file ----
+<Files ".ftp-deploy-sync-state.json">
+  Require all denied
+</Files>

@@ -1,0 +1,743 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Python — Blog · PlacementClass</title><meta name="description" content="Learn Python step by step: fundamentals, data structures, OOP, databases, data science, web development and interview practice."><link rel="canonical" href="https://www.placementclass.com/blog/subjects/python/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#4f46e5"><meta property="og:type" content="website"><meta property="og:site_name" content="PlacementClass"><meta property="og:title" content="Python — Blog · PlacementClass"><meta property="og:description" content="Learn Python step by step: fundamentals, data structures, OOP, databases, data science, web development and interview practice."><meta property="og:url" content="https://www.placementclass.com/blog/subjects/python/"><meta property="og:image" content="https://www.placementclass.com/og-default.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PlacementClass — Crack your placement. Have fun doing it."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Python — Blog · PlacementClass"><meta name="twitter:description" content="Learn Python step by step: fundamentals, data structures, OOP, databases, data science, web development and interview practice."><meta name="twitter:image" content="https://www.placementclass.com/og-default.png"><meta name="twitter:image:alt" content="PlacementClass — Crack your placement. Have fun doing it."><meta name="pc-game-section" content="blog" data-pc-game-init><script type="module" src="/_astro/GameInit.astro_astro_type_script_index_0_lang.BhOPdStP.js"></script><link rel="stylesheet" href="/_astro/_subject_.N_5rmIue.css">
+<link rel="stylesheet" href="/_astro/_slug_.DY7TtX2K.css"></head> <body class="flex min-h-screen flex-col"> <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-brand-600 focus:px-4 focus:py-2 focus:text-white">
+Skip to content
+</a> <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/75" data-astro-cid-3ef6ksr2> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl ">  <div class="flex h-16 items-center justify-between" data-astro-cid-3ef6ksr2> <a href="/" class="flex items-center gap-2 font-display text-lg font-semibold text-slate-900" data-astro-cid-3ef6ksr2> <span class="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 text-white" data-astro-cid-3ef6ksr2> <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-3ef6ksr2="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M17.7 6.3l-2.4 2.4M8.7 15.3l-2.4 2.4"/></svg> </span> PlacementClass </a>  <nav class="hidden items-center gap-1 lg:flex" aria-label="Primary" data-astro-cid-3ef6ksr2> <a href="/" class="rounded-lg px-2.5 py-2 text-base font-semibold transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Home </a><details class="group relative" data-nav-dropdown data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden px-2.5 py-2 text-base font-semibold text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Placement Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2> <path d="m6 9 6 6 6-6" data-astro-cid-3ef6ksr2></path> </svg> </summary> <ul class="absolute left-0 top-full z-50 mt-1 w-60 rounded-xl border border-slate-200 bg-white py-1 shadow-lg overflow-hidden" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/courses/claude-code/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Claude Code </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/generative-ai/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Generative AI </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/n8n/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> n8n Automation </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/data-science/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Data Science </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/data-analytics/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Data Analytics </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/dsa-complete/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> DSA </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/languages/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Languages </a> </li><li class="mt-1 border-t border-slate-100 pt-1" data-astro-cid-3ef6ksr2> <a href="/courses/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> All Courses </a> </li> </ul> </details><details class="group relative" data-nav-dropdown data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden px-2.5 py-2 text-base font-semibold text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2> <path d="m6 9 6 6 6-6" data-astro-cid-3ef6ksr2></path> </svg> </summary> <ul class="absolute left-0 top-full z-50 mt-1 w-60 rounded-xl border border-slate-200 bg-white py-1 shadow-lg " data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <details class="group/sub relative" data-nav-sub data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-4 py-2.5 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-none" data-astro-cid-3ef6ksr2> GATE-CS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2><path d="m9 6 6 6-6 6" data-astro-cid-3ef6ksr2></path></svg> </summary> <ul class="absolute left-full top-0 z-50 -ml-1 w-64 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/gate/cs/lectures/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Lectures </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/cs/pyq/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Previous Year Questions (PYQ) </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/cs/practice-test/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Practice Test </a> </li> </ul> </details> </li><li data-astro-cid-3ef6ksr2> <details class="group/sub relative" data-nav-sub data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-4 py-2.5 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-none" data-astro-cid-3ef6ksr2> GATE-DA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2><path d="m9 6 6 6-6 6" data-astro-cid-3ef6ksr2></path></svg> </summary> <ul class="absolute left-full top-0 z-50 -ml-1 w-64 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/gate/da/lectures/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Lectures </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/da/pyq/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Previous Year Questions (PYQ) </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/da/practice-test/" class="block px-4 py-2.5 text-sm transition-colors text-slate-700 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Practice Test </a> </li> </ul> </details> </li> </ul> </details><a href="/jobs" class="rounded-lg px-2.5 py-2 text-base font-semibold transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Jobs </a><a href="/blog" aria-current="page" class="rounded-lg px-2.5 py-2 text-base font-semibold transition-colors text-brand-700" data-astro-cid-3ef6ksr2> Blog </a> </nav> <div class="flex items-center gap-2" data-astro-cid-3ef6ksr2>  <div class="hidden items-center gap-1 lg:flex" data-astro-cid-3ef6ksr2> <a data-auth-anon href="/account/" class="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2>
+Log In
+</a> <div data-auth-anon data-astro-cid-3ef6ksr2> <a href="/account/?mode=register" class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-3.5 py-2 text-sm font-semibold text-brand-700 ring-1 ring-inset ring-brand-600 hover:bg-brand-50 " data-astro-cid-3ef6ksr2="true">
+Join for Free
+</a> </div> </div>  <astro-island uid="takE1" component-url="/_astro/UserMenu.CXCdgk5S.js" component-export="default" renderer-url="/_astro/client.D3UIzsV8.js" props="{&quot;notifications&quot;:[0,true],&quot;data-astro-cid-3ef6ksr2&quot;:[0,true]}" ssr client="idle" opts="{&quot;name&quot;:&quot;UserMenu&quot;,&quot;value&quot;:true}"></astro-island> <button id="nav-toggle" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg text-slate-700 hover:bg-slate-100 lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-astro-cid-3ef6ksr2> <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="nav-open-icon" data-astro-cid-3ef6ksr2="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> <svg class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="nav-close-icon" data-astro-cid-3ef6ksr2="true"><path d="M18 6 6 18M6 6l12 12"/></svg> </button> </div> </div>  </div> <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white lg:hidden" data-astro-cid-3ef6ksr2> <div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl ">  <nav class="flex flex-col gap-1 py-4" aria-label="Mobile" data-astro-cid-3ef6ksr2> <a href="/" class="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Home </a><details data-nav-dropdown class="group" data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Placement Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2> <path d="m6 9 6 6 6-6" data-astro-cid-3ef6ksr2></path> </svg> </summary> <ul class="mb-1 ml-3 border-l border-slate-200 pl-2" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/courses/claude-code/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Claude Code </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/generative-ai/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Generative AI </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/n8n/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> n8n Automation </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/data-science/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Data Science </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/data-analytics/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Data Analytics </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/dsa-complete/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> DSA </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/languages/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Languages </a> </li><li data-astro-cid-3ef6ksr2> <a href="/courses/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> All Courses </a> </li> </ul> </details><details data-nav-dropdown class="group" data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> GATE Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2> <path d="m6 9 6 6 6-6" data-astro-cid-3ef6ksr2></path> </svg> </summary> <ul class="mb-1 ml-3 border-l border-slate-200 pl-2" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <details class="group/sub" data-nav-sub data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-3 py-2 text-sm text-slate-600 hover:bg-slate-50" data-astro-cid-3ef6ksr2> GATE-CS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open/sub:rotate-90 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2><path d="m9 6 6 6-6 6" data-astro-cid-3ef6ksr2></path></svg> </summary> <ul class="mb-1 ml-3 border-l border-slate-200 pl-2" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/gate/cs/lectures/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Lectures </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/cs/pyq/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Previous Year Questions (PYQ) </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/cs/practice-test/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Practice Test </a> </li> </ul> </details> </li><li data-astro-cid-3ef6ksr2> <details class="group/sub" data-nav-sub data-astro-cid-3ef6ksr2> <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg transition-colors [&#38;::-webkit-details-marker]:hidden justify-between px-3 py-2 text-sm text-slate-600 hover:bg-slate-50" data-astro-cid-3ef6ksr2> GATE-DA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open/sub:rotate-90 motion-reduce:transition-none" aria-hidden="true" data-astro-cid-3ef6ksr2><path d="m9 6 6 6-6 6" data-astro-cid-3ef6ksr2></path></svg> </summary> <ul class="mb-1 ml-3 border-l border-slate-200 pl-2" data-astro-cid-3ef6ksr2> <li data-astro-cid-3ef6ksr2> <a href="/gate/da/lectures/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Lectures </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/da/pyq/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Previous Year Questions (PYQ) </a> </li><li data-astro-cid-3ef6ksr2> <a href="/gate/da/practice-test/" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-50 text-slate-600" data-astro-cid-3ef6ksr2> Practice Test </a> </li> </ul> </details> </li> </ul> </details><a href="/jobs" class="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Jobs </a><a href="/blog" class="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Blog </a> <a data-auth-anon href="/account/" class="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2>
+Log In
+</a> <div data-auth-anon class="mt-2" data-astro-cid-3ef6ksr2> <a href="/account/?mode=register" class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-5 py-2.5 text-sm font-semibold text-brand-700 ring-1 ring-inset ring-brand-600 hover:bg-brand-50 w-full" data-astro-cid-3ef6ksr2="true">
+Join for Free
+</a> </div>  <div data-auth-user class="hidden" data-astro-cid-3ef6ksr2> <p class="mt-3 border-t border-slate-200 px-3 pb-1 pt-4 text-xs font-semibold uppercase tracking-wide text-slate-500" data-astro-cid-3ef6ksr2>
+Account
+</p> <a href="/account/" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> My Profile </a><a href="/courses/" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> My Courses </a><a href="/leaderboard/" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> Leaderboard </a><a href="/account/purchases/" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2> My Purchases </a> <button type="button" data-logout class="block w-full rounded-lg px-3 py-2.5 text-left text-base font-medium text-slate-700 hover:bg-slate-50" data-astro-cid-3ef6ksr2>
+Log out
+</button> </div> <a href="https://www.youtube.com/@gate_da_ai" class="inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-5 py-2.5 text-sm bg-white text-slate-900 ring-1 ring-inset ring-slate-200 hover:bg-slate-50 mt-1" target="_blank" rel="noopener" data-astro-cid-3ef6ksr2="true"> <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-3ef6ksr2="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg> Watch on YouTube
+</a> </nav>  </div> </div> </header>  <div class="border-b border-slate-100 bg-white" data-astro-cid-3ef6ksr2> <div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl ">  <nav aria-label="Courses quick links" class="course-rail flex items-center gap-1 overflow-x-auto py-1.5" data-astro-cid-3ef6ksr2> <a href="/courses/generative-ai/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GenAI </a><a href="/courses/data-science/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Data Science </a><a href="/courses/data-analytics/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Data Analytics </a><a href="/courses/dsa-complete/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> DSA </a><a href="/courses/python-complete/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> Python </a><a href="/gate/cs/pyq/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE-CS PYQ </a><a href="/gate/da/pyq/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE-DA PYQ </a><a href="/gate/cs/practice-test/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE-CS Practice Test </a><a href="/gate/da/practice-test/" class="shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition-colors text-slate-600 hover:bg-slate-50 hover:text-slate-900" data-astro-cid-3ef6ksr2> GATE-DA Practice Test </a> </nav>  </div> </div>  <script type="module">const s=document.getElementById("nav-toggle"),l=document.getElementById("mobile-menu"),f=document.getElementById("nav-open-icon"),m=document.getElementById("nav-close-icon"),o=Array.from(document.querySelectorAll("details[data-nav-dropdown]")),u=e=>{let t=!1;for(const n of o)n===e||!n.open||(n.open=!1,t=!0);return t};for(const e of o)e.addEventListener("toggle",()=>{e.open?u(e):e.querySelectorAll("details[data-nav-sub]").forEach(t=>t.open=!1)});const d=Array.from(document.querySelectorAll("details[data-nav-sub]"));for(const e of d)e.addEventListener("toggle",()=>{if(e.open)for(const t of d)t!==e&&t.parentElement?.parentElement===e.parentElement?.parentElement&&(t.open=!1)});const a=window.matchMedia("(hover: hover) and (min-width: 1024px)"),i=new WeakMap,p=Array.from(document.querySelectorAll("nav[aria-label='Primary'] details[data-nav-dropdown], nav[aria-label='Primary'] details[data-nav-sub]"));for(const e of p)e.addEventListener("pointerenter",t=>{!a.matches||t.pointerType!=="mouse"||(window.clearTimeout(i.get(e)),e.open=!0)}),e.addEventListener("pointerleave",t=>{!a.matches||t.pointerType!=="mouse"||i.set(e,window.setTimeout(()=>e.open=!1,180))}),e.querySelector(":scope > summary")?.addEventListener("click",t=>{a.matches&&t.detail>0&&t.preventDefault()});document.addEventListener("pointerdown",e=>{const t=e.target;for(const n of o)n.open&&!n.contains(t)&&(n.open=!1)});const c=e=>{l?.classList.toggle("hidden",!e),f?.classList.toggle("hidden",e),m?.classList.toggle("hidden",!e),s?.setAttribute("aria-expanded",String(e)),s?.setAttribute("aria-label",e?"Close menu":"Open menu"),e||u()};s?.addEventListener("click",()=>c(l?.classList.contains("hidden")??!0));l?.querySelectorAll("a").forEach(e=>e.addEventListener("click",()=>c(!1)));document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;const t=d.find(r=>r.open);if(t){t.open=!1,t.querySelector("summary")?.focus();return}const n=o.find(r=>r.open);if(n){n.open=!1,n.querySelector("summary")?.focus();return}c(!1)});</script> <script type="module" src="/_astro/Header.astro_astro_type_script_index_1_lang.1Irm3vwK.js"></script> <main id="main" class="flex-1">  <div class="blog-reader mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8" data-blog-reader data-collapse-others="true"> <nav aria-label="Subjects" class="blog-topnav -mx-4 overflow-x-auto px-4 py-3 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8"> <ul class="flex w-max items-center gap-1.5"> <li> <a href="/blog/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100"> <span aria-hidden="true">← </span>All blogs
+</a> </li> <li> <a href="/blog/subjects/gate-cs/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> GATE CS </a> </li><li> <a href="/blog/subjects/gate-da/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> GATE DA </a> </li><li> <a href="/blog/subjects/python/" aria-current="page" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 bg-brand-600 text-white"> Python </a> </li><li> <a href="/blog/subjects/sql/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> SQL </a> </li><li> <a href="/blog/subjects/java/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Java </a> </li><li> <a href="/blog/subjects/machine-learning/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Machine Learning </a> </li><li> <a href="/blog/subjects/deep-learning/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Deep Learning </a> </li><li> <a href="/blog/subjects/artificial-intelligence/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Artificial Intelligence </a> </li><li> <a href="/blog/subjects/generative-ai/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Generative AI </a> </li><li> <a href="/blog/subjects/data-science/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Data Science </a> </li><li> <a href="/blog/subjects/data-analytics/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Data Analytics </a> </li><li> <a href="/blog/subjects/data-analyst/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Data Analyst </a> </li><li> <a href="/blog/subjects/excel/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Excel </a> </li><li> <a href="/blog/subjects/advanced-excel/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Advanced Excel </a> </li><li> <a href="/blog/subjects/power-bi/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Power BI </a> </li><li> <a href="/blog/subjects/statistics/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Statistics </a> </li><li> <a href="/blog/subjects/nlp/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Natural Language Processing </a> </li><li> <a href="/blog/subjects/dsa/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Data Structures and Algorithms </a> </li><li> <a href="/blog/subjects/dbms/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Database Management Systems </a> </li><li> <a href="/blog/subjects/cloud-computing/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Cloud Computing </a> </li><li> <a href="/blog/subjects/interview-prep/" class="shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 text-slate-600 hover:bg-slate-100 hover:text-slate-900"> Interview Preparation </a> </li> </ul> </nav> <div class="mt-4 border-t border-slate-200 pt-6 lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-10"> <button type="button" data-toc-open class="mb-5 inline-flex items-center gap-2 rounded-lg bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 ring-1 ring-slate-200 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 lg:hidden" aria-controls="blog-toc" aria-expanded="false"> <span aria-hidden="true">☰</span> Contents
+</button> <div data-toc-backdrop class="fixed inset-0 z-[55] bg-slate-900/40 opacity-0 pointer-events-none transition-opacity data-[open=true]:opacity-100 data-[open=true]:pointer-events-auto lg:hidden"></div> <aside id="blog-toc" data-toc aria-label="Python topics" class="fixed inset-y-0 left-0 z-[60] w-80 max-w-[85vw] -translate-x-full overflow-y-auto bg-white p-5 shadow-xl transition-transform data-[open=true]:translate-x-0 lg:sticky lg:top-20 lg:z-auto lg:max-h-[calc(100vh-6rem)] lg:w-auto lg:max-w-none lg:translate-x-0 lg:self-start lg:bg-transparent lg:p-0 lg:pr-2 lg:shadow-none"> <div class="mb-3 flex items-center justify-between"> <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Python topics</p> <button type="button" data-toc-close class="rounded p-1 text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 lg:hidden" aria-label="Close contents">✕</button> </div> <ul class="space-y-0.5 border-l border-slate-200"> <li data-toc-group> <div class="flex items-center"> <a href="#python-fundamentals" data-toc-link data-target="python-fundamentals" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Python Fundamentals </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Python Fundamentals" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#introduction" data-toc-link data-target="introduction" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Introduction </a> </li><li> <a href="#input--output" data-toc-link data-target="input--output" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Input &amp; Output </a> </li><li> <a href="#variables" data-toc-link data-target="variables" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Variables </a> </li><li> <a href="#operators" data-toc-link data-target="operators" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Operators </a> </li><li> <a href="#keywords" data-toc-link data-target="keywords" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Keywords </a> </li><li> <a href="#data-types" data-toc-link data-target="data-types" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Data Types </a> </li><li> <a href="#conditional-statements" data-toc-link data-target="conditional-statements" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Conditional Statements </a> </li><li> <a href="#loops" data-toc-link data-target="loops" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Loops </a> </li><li> <a href="#functions" data-toc-link data-target="functions" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Functions </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#python-data-structures" data-toc-link data-target="python-data-structures" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Python Data Structures </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Python Data Structures" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#string" data-toc-link data-target="string" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> String </a> </li><li> <a href="#list" data-toc-link data-target="list" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> List </a> </li><li> <a href="#tuples" data-toc-link data-target="tuples" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Tuples </a> </li><li> <a href="#dictionary" data-toc-link data-target="dictionary" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Dictionary </a> </li><li> <a href="#set" data-toc-link data-target="set" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Set </a> </li><li> <a href="#arrays" data-toc-link data-target="arrays" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Arrays </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#advanced-python" data-toc-link data-target="advanced-python" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Advanced Python </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Advanced Python" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#oop-concepts" data-toc-link data-target="oop-concepts" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> OOP Concepts </a> </li><li> <a href="#exception-handling" data-toc-link data-target="exception-handling" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Exception Handling </a> </li><li> <a href="#file-handling" data-toc-link data-target="file-handling" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> File Handling </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#python-database" data-toc-link data-target="python-database" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Python Database </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Python Database" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#mongodb" data-toc-link data-target="mongodb" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> MongoDB </a> </li><li> <a href="#mysql" data-toc-link data-target="mysql" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> MySQL </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#packages" data-toc-link data-target="packages" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Packages </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Packages" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#modules" data-toc-link data-target="modules" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Modules </a> </li><li> <a href="#dsa-libraries" data-toc-link data-target="dsa-libraries" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> DSA Libraries </a> </li><li> <a href="#python-gui" data-toc-link data-target="python-gui" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Python GUI </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#data-science-with-python" data-toc-link data-target="data-science-with-python" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Data Science with Python </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Data Science with Python" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#numpy" data-toc-link data-target="numpy" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Numpy </a> </li><li> <a href="#pandas" data-toc-link data-target="pandas" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Pandas </a> </li><li> <a href="#matplotlib" data-toc-link data-target="matplotlib" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Matplotlib </a> </li><li> <a href="#seaborn" data-toc-link data-target="seaborn" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Seaborn </a> </li><li> <a href="#statsmodel" data-toc-link data-target="statsmodel" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> StatsModel </a> </li><li> <a href="#model-building" data-toc-link data-target="model-building" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Model Building </a> </li><li> <a href="#tensorflow" data-toc-link data-target="tensorflow" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> TensorFlow </a> </li><li> <a href="#pytorch" data-toc-link data-target="pytorch" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> PyTorch </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#web-development-with-python" data-toc-link data-target="web-development-with-python" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Web Development with Python </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Web Development with Python" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#flask" data-toc-link data-target="flask" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Flask </a> </li><li> <a href="#django" data-toc-link data-target="django" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Django </a> </li><li> <a href="#django-orm" data-toc-link data-target="django-orm" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Django ORM </a> </li><li> <a href="#jinja2-templating" data-toc-link data-target="jinja2-templating" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Jinja2 Templating </a> </li><li> <a href="#django-templates" data-toc-link data-target="django-templates" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Django Templates </a> </li><li> <a href="#rest-api" data-toc-link data-target="rest-api" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> REST API </a> </li><li> <a href="#build-api-with-drf" data-toc-link data-target="build-api-with-drf" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Build API with DRF </a> </li> </ul> </li><li data-toc-group> <div class="flex items-center"> <a href="#python-practice" data-toc-link data-target="python-practice" class="toc-link block flex-1 rounded-r px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Python Practice </a> <button type="button" data-toc-toggle aria-expanded="true" aria-label="Toggle Python Practice" class="mr-1 grid h-7 w-7 shrink-0 place-items-center rounded text-slate-500 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> <svg class="toc-chevron h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"></path></svg> </button> </div> <ul data-toc-children class="mb-1 ml-3 border-l border-slate-200"> <li> <a href="#quiz" data-toc-link data-target="quiz" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Quiz </a> </li><li> <a href="#practice-problems" data-toc-link data-target="practice-problems" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Practice Problems </a> </li><li> <a href="#interview-q--a" data-toc-link data-target="interview-q--a" class="toc-link block rounded-r px-3 py-1 text-[13px] text-slate-600 hover:text-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"> Interview Q &amp; A </a> </li> </ul> </li> </ul> </aside> <div class="min-w-0">  <nav aria-label="Breadcrumb" class="text-sm"> <ol class="flex flex-wrap items-center gap-1.5 text-slate-500"> <li><a href="/" class="hover:text-brand-700">Home</a></li> <li aria-hidden="true">/</li> <li><a href="/blog/" class="hover:text-brand-700">Blog</a></li> </ol> </nav> <article class="mt-5 max-w-3xl pb-12"> <header class="border-b border-slate-200 pb-6"> <h1 class="text-3xl font-bold text-slate-900 sm:text-4xl">Python Tutorial</h1> <p class="mt-3 text-lg text-slate-600">Learn Python step by step: fundamentals, data structures, OOP, databases, data science, web development and interview practice.</p> <p class="mt-3 text-sm font-medium text-slate-500">41 topics, from the basics to practice</p> </header> <div class="blog-article mt-8"> <div class="max-w-none leading-relaxed text-slate-600 [&#38;>*+*]:mt-4 [&#38;_h2]:mt-8 [&#38;_h2]:text-lg [&#38;_h2]:font-bold [&#38;_h2]:text-slate-900 [&#38;_h3]:mt-6 [&#38;_h3]:text-base [&#38;_h3]:font-semibold [&#38;_h3]:text-slate-900 [&#38;_h4]:mt-5 [&#38;_h4]:text-sm [&#38;_h4]:font-semibold [&#38;_h4]:text-slate-900 [&#38;_ul]:list-disc [&#38;_ul]:pl-5 [&#38;_ol]:list-decimal [&#38;_ol]:pl-5 [&#38;_li+li]:mt-1.5 [&#38;_strong]:text-slate-800 [&#38;_a]:font-medium [&#38;_a]:text-brand-700 [&#38;_a:hover]:text-brand-800 [&#38;_code]:rounded [&#38;_code]:bg-slate-100 [&#38;_code]:px-1 [&#38;_code]:py-0.5 [&#38;_code]:text-[0.85em] [&#38;_code]:text-slate-800 [&#38;_pre]:overflow-x-auto [&#38;_pre]:rounded-lg [&#38;_pre]:bg-slate-50 [&#38;_pre]:p-4 [&#38;_pre]:text-sm [&#38;_pre]:leading-relaxed [&#38;_pre]:text-slate-800 [&#38;_pre]:ring-1 [&#38;_pre]:ring-slate-200 [&#38;_pre_code]:bg-transparent [&#38;_pre_code]:p-0 [&#38;_pre_code]:text-[1em] [&#38;_pre_code]:text-inherit [&#38;_blockquote]:border-l-4 [&#38;_blockquote]:border-brand-200 [&#38;_blockquote]:pl-4 [&#38;_blockquote]:text-slate-700 [&#38;_blockquote]:italic [&#38;_table]:block [&#38;_table]:w-max [&#38;_table]:max-w-full [&#38;_table]:overflow-x-auto [&#38;_table]:text-sm [&#38;_th]:border [&#38;_th]:border-slate-200 [&#38;_th]:bg-slate-50 [&#38;_th]:px-3 [&#38;_th]:py-2 [&#38;_th]:text-left [&#38;_th]:font-semibold [&#38;_th]:text-slate-900 [&#38;_td]:border [&#38;_td]:border-slate-200 [&#38;_td]:px-3 [&#38;_td]:py-2 [&#38;_td]:align-top [&#38;_hr]:my-8 [&#38;_hr]:border-slate-200 text-lg">  <img src="/blog/python/hero.svg" alt="Learn Python banner with a small code example" width="600" height="230" loading="lazy" decoding="async">
+<p>Python is a high-level, general-purpose language known for readable code. It is used for scripting, web backends, automation, data analysis and machine learning. This guide goes in order: start at the top and work down, or jump to any topic from the contents on the left.</p>
+<h2 id="python-fundamentals">Python Fundamentals</h2>
+<img src="/blog/python/banner-fundamentals.svg" alt="Python Fundamentals section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>The building blocks every program uses: how to run code, read and print values, store data, make decisions and repeat work.</p>
+<h3 id="introduction">Introduction</h3>
+<p>Python code is run by an interpreter, line by line, so you can try ideas instantly. It is dynamically typed (you don’t declare types) and uses indentation instead of braces to group code.</p>
+<p>Check your install and run a first program:</p>
+<pre><code class="language-python"># hello.py
+print("Hello, World!")
+</code></pre>
+<p>Run it from a terminal with <code>python hello.py</code>. Comments start with <code>#</code>. Indentation is part of the syntax: the lines inside an <code>if</code>, loop or function must be indented the same amount (4 spaces is the standard).</p>
+<p><strong>Key takeaways</strong></p>
+<ul>
+<li>Python is interpreted and dynamically typed.</li>
+<li>Indentation defines blocks.</li>
+<li>Use <code>python file.py</code> to run a script.</li>
+</ul>
+<h3 id="input--output">Input &#x26; Output</h3>
+<p><code>print()</code> writes to the screen and <code>input()</code> reads a line of text from the user. <code>input()</code> always returns a string, so convert it when you need a number.</p>
+<pre><code class="language-python">name = input("Your name: ")
+age = int(input("Your age: "))
+print("Hello", name, "- next year you will be", age + 1)
+print(f"Hello {name}!")          # f-string formatting
+print("a", "b", sep="-", end="!\n")  # a-b!
+</code></pre>
+<p>f-strings (<code>f"..."</code>) put expressions inside <code>{}</code> and are the clearest way to format output.</p>
+<h3 id="variables">Variables</h3>
+<img src="/blog/python/variables.svg" alt="Diagram: the name x pointing to a value, then re-pointed to another value" width="600" height="260" loading="lazy" decoding="async">
+<p>A variable is a name that refers to a value. You create it by assigning with <code>=</code>; there is no declaration.</p>
+<pre><code class="language-python">x = 10
+name = "Asha"
+x, y, z = 1, 2, 3        # multiple assignment
+a = b = 0                # same value to both
+x = "now a string"       # a name can be rebound to any type
+print(type(x))           # &#x3C;class 'str'>
+</code></pre>
+<p>Names are case-sensitive, may contain letters, digits and <code>_</code>, and cannot start with a digit. By convention use <code>snake_case</code>.</p>
+<div class="walk" data-walk="variables"></div>
+<h3 id="operators">Operators</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Group</th><th>Operators</th><th>Example</th></tr></thead><tbody><tr><td>Arithmetic</td><td><code>+ - * / // % **</code></td><td><code>7 // 2</code> is <code>3</code>, <code>2 ** 3</code> is <code>8</code></td></tr><tr><td>Comparison</td><td><code>== != &#x3C; > &#x3C;= >=</code></td><td><code>3 >= 3</code> is <code>True</code></td></tr><tr><td>Logical</td><td><code>and or not</code></td><td><code>x > 0 and x &#x3C; 10</code></td></tr><tr><td>Assignment</td><td><code>= += -= *= /=</code></td><td><code>x += 1</code></td></tr><tr><td>Membership</td><td><code>in</code>, <code>not in</code></td><td><code>"a" in "cat"</code></td></tr><tr><td>Identity</td><td><code>is</code>, <code>is not</code></td><td><code>x is None</code></td></tr></tbody></table>
+<p><code>/</code> always gives a float; <code>//</code> is floor division; <code>%</code> is the remainder. Use <code>==</code> to compare values and <code>is</code> to check whether two names point to the same object.</p>
+<h3 id="keywords">Keywords</h3>
+<p>Keywords are reserved words with a fixed meaning, so you cannot use them as variable names. Examples: <code>if</code>, <code>else</code>, <code>for</code>, <code>while</code>, <code>def</code>, <code>class</code>, <code>return</code>, <code>import</code>, <code>try</code>, <code>None</code>, <code>True</code>, <code>False</code>.</p>
+<pre><code class="language-python">import keyword
+print(keyword.kwlist)    # the full list for your Python version
+print(keyword.iskeyword("lambda"))  # True
+</code></pre>
+<h3 id="data-types">Data Types</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Type</th><th>Example</th><th>Notes</th></tr></thead><tbody><tr><td><code>int</code></td><td><code>42</code></td><td>unlimited size</td></tr><tr><td><code>float</code></td><td><code>3.14</code></td><td>decimal numbers</td></tr><tr><td><code>complex</code></td><td><code>2 + 3j</code></td><td>real and imaginary parts</td></tr><tr><td><code>str</code></td><td><code>"hi"</code></td><td>immutable text</td></tr><tr><td><code>bool</code></td><td><code>True</code></td><td>a subtype of <code>int</code></td></tr><tr><td><code>list</code></td><td><code>[1, 2]</code></td><td>ordered, mutable</td></tr><tr><td><code>tuple</code></td><td><code>(1, 2)</code></td><td>ordered, immutable</td></tr><tr><td><code>dict</code></td><td><code>{"a": 1}</code></td><td>key-value pairs</td></tr><tr><td><code>set</code></td><td><code>{1, 2}</code></td><td>unique items</td></tr><tr><td><code>NoneType</code></td><td><code>None</code></td><td>”no value”</td></tr></tbody></table>
+<pre><code class="language-python">print(type(3), type(3.0), type("3"), type([3]))
+print(int("42") + 1, float("2.5"), str(7), bool(0))  # conversions
+</code></pre>
+<h3 id="conditional-statements">Conditional Statements</h3>
+<p><code>if</code>, <code>elif</code> and <code>else</code> choose which block runs. Only the first true branch executes.</p>
+<pre><code class="language-python">marks = 72
+if marks >= 90:
+    grade = "A"
+elif marks >= 60:
+    grade = "B"
+else:
+    grade = "C"
+print(grade)                      # B
+
+status = "pass" if marks >= 40 else "fail"   # conditional expression
+</code></pre>
+<p><code>0</code>, <code>""</code>, <code>[]</code>, <code>{}</code> and <code>None</code> count as false; most other values count as true.</p>
+<div class="walk" data-walk="conditions"></div>
+<h3 id="loops">Loops</h3>
+<p><code>for</code> walks over any iterable; <code>while</code> repeats while a condition holds. <code>break</code> leaves a loop and <code>continue</code> skips to the next round.</p>
+<pre><code class="language-python">for i in range(3):          # 0, 1, 2
+    print(i)
+
+for index, fruit in enumerate(["apple", "kiwi"], start=1):
+    print(index, fruit)
+
+n = 3
+while n > 0:
+    print(n)
+    n -= 1
+
+for n in range(10):
+    if n == 4:
+        break               # stop the loop
+</code></pre>
+<p>A loop can have an <code>else</code> block that runs only if the loop finished without <code>break</code>.</p>
+<div class="walk" data-walk="loops"></div>
+<h3 id="functions">Functions</h3>
+<p>A function packages reusable code. Define it with <code>def</code>, give it parameters, and <code>return</code> a result.</p>
+<pre><code class="language-python">def area(width, height=1):
+    """Return the area of a rectangle."""
+    return width * height
+
+print(area(3, 4))           # 12
+print(area(5))              # 5 (default height)
+print(area(height=2, width=6))  # keyword arguments
+
+def total(*numbers):        # any number of positional arguments
+    return sum(numbers)
+
+square = lambda x: x * x    # small anonymous function
+</code></pre>
+<p>Variables created inside a function are local to it. A function with no <code>return</code> gives back <code>None</code>.</p>
+<div class="walk" data-walk="functions"></div>
+<h2 id="python-data-structures">Python Data Structures</h2>
+<img src="/blog/python/banner-structures.svg" alt="Python Data Structures section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>Built-in containers for grouping values. Choosing the right one makes code shorter and faster.</p>
+<h3 id="string">String</h3>
+<p>A string is an immutable sequence of characters. You can index and slice it, but not change a character in place.</p>
+<pre><code class="language-python">s = "Python"
+print(s[0], s[-1], s[1:4])      # P n yth
+print(s.upper(), s.lower(), len(s))
+print("  hi  ".strip())          # hi
+print("a,b,c".split(","))        # ['a', 'b', 'c']
+print("-".join(["a", "b"]))      # a-b
+print("cat" in "concatenate")    # True
+print(s.replace("P", "J"))       # Jython
+</code></pre>
+<h3 id="list">List</h3>
+<img src="/blog/python/list-index.svg" alt="Diagram: list items with forward and backward index numbers" width="600" height="260" loading="lazy" decoding="async">
+<p>A list is an ordered, changeable collection that can hold mixed types.</p>
+<pre><code class="language-python">nums = [3, 1, 2]
+nums.append(4)           # [3, 1, 2, 4]
+nums.insert(0, 9)        # [9, 3, 1, 2, 4]
+nums.remove(1)           # removes first 1
+last = nums.pop()        # removes and returns 4
+nums.sort()              # in place
+print(nums, len(nums), nums[0])
+squares = [x * x for x in range(5)]   # list comprehension
+print(squares)           # [0, 1, 4, 9, 16]
+</code></pre>
+<div class="walk" data-walk="lists"></div>
+<h3 id="tuples">Tuples</h3>
+<p>A tuple is like a list that cannot be changed. Use it for fixed groups of values, such as coordinates, and as dictionary keys.</p>
+<pre><code class="language-python">point = (2, 5)
+x, y = point             # unpacking
+single = (7,)            # note the comma
+print(point[0], len(point))
+# point[0] = 1           # TypeError: tuples are immutable
+</code></pre>
+<h3 id="dictionary">Dictionary</h3>
+<img src="/blog/python/dict.svg" alt="Diagram: dictionary keys linked to their values" width="600" height="292" loading="lazy" decoding="async">
+<p>A dictionary maps keys to values. Lookups by key are fast. Keys must be hashable (strings, numbers, tuples).</p>
+<pre><code class="language-python">student = {"name": "Asha", "age": 20}
+student["city"] = "Pune"            # add
+print(student["name"])              # Asha
+print(student.get("phone", "n/a"))  # n/a (no KeyError)
+for key, value in student.items():
+    print(key, value)
+del student["age"]
+squares = {n: n * n for n in range(4)}   # dict comprehension
+</code></pre>
+<h3 id="set">Set</h3>
+<img src="/blog/python/set.svg" alt="Venn diagram showing union, intersection and difference of two sets" width="600" height="270" loading="lazy" decoding="async">
+<p>A set stores unique items with no order. It is the quickest way to remove duplicates and test membership.</p>
+<pre><code class="language-python">a = {1, 2, 3}
+b = {3, 4}
+print(a | b)       # union        {1, 2, 3, 4}
+print(a &#x26; b)       # intersection {3}
+print(a - b)       # difference   {1, 2}
+print(list(set([1, 1, 2, 2])))   # [1, 2]
+a.add(10)
+print(2 in a)      # True
+</code></pre>
+<h3 id="arrays">Arrays</h3>
+<p>Python lists are flexible but store references to objects. For compact arrays of one numeric type, use the <code>array</code> module; for fast maths on large data, use NumPy (covered later).</p>
+<pre><code class="language-python">from array import array
+marks = array("i", [10, 20, 30])   # "i" = signed int
+marks.append(40)
+print(marks[1], len(marks), marks.tolist())
+</code></pre>
+<h2 id="advanced-python">Advanced Python</h2>
+<img src="/blog/python/banner-advanced.svg" alt="Advanced Python section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>Programming with objects, handling errors safely and working with files.</p>
+<h3 id="oop-concepts">OOP Concepts</h3>
+<img src="/blog/python/oop.svg" alt="Diagram: a parent class, a child class and objects created from them" width="600" height="270" loading="lazy" decoding="async">
+<p>Object-oriented programming models things as classes (blueprints) and objects (instances). The four ideas are encapsulation, abstraction, inheritance and polymorphism.</p>
+<pre><code class="language-python">class Animal:
+    def __init__(self, name):
+        self.name = name              # instance attribute
+
+    def speak(self):
+        return f"{self.name} makes a sound"
+
+class Dog(Animal):                    # inheritance
+    def speak(self):                  # overriding = polymorphism
+        return f"{self.name} barks"
+
+for pet in (Animal("Generic"), Dog("Rex")):
+    print(pet.speak())
+</code></pre>
+<p><code>self</code> is the object the method is called on. Prefix an attribute with <code>_</code> (by convention) to mark it as internal. Use <code>super().__init__(...)</code> to call the parent’s constructor.</p>
+<div class="walk" data-walk="oop"></div>
+<h3 id="exception-handling">Exception Handling</h3>
+<img src="/blog/python/exceptions.svg" alt="Flowchart of try, except, else and finally" width="600" height="296" loading="lazy" decoding="async">
+<p>Exceptions are errors raised while the program runs. Catch them with <code>try</code> and <code>except</code> so the program can recover.</p>
+<pre><code class="language-python">try:
+    value = int(input("Number: "))
+    print(10 / value)
+except ValueError:
+    print("That is not a number")
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+else:
+    print("No error happened")
+finally:
+    print("Always runs")
+
+raise ValueError("custom message")    # raise your own
+</code></pre>
+<p>Catch the most specific exception you can, and avoid a bare <code>except:</code> that hides bugs.</p>
+<div class="walk" data-walk="exceptions"></div>
+<h3 id="file-handling">File Handling</h3>
+<p>Use <code>open()</code> inside a <code>with</code> block, which closes the file automatically even if an error occurs.</p>
+<pre><code class="language-python">with open("notes.txt", "w") as f:       # "w" write, "a" append, "r" read
+    f.write("line one\n")
+    f.write("line two\n")
+
+with open("notes.txt") as f:
+    for line in f:                      # reads one line at a time
+        print(line.strip())
+
+with open("notes.txt") as f:
+    text = f.read()                     # whole file as a string
+</code></pre>
+<h2 id="python-database">Python Database</h2>
+<img src="/blog/python/banner-database.svg" alt="Python Database section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>Python talks to databases through driver packages. Always pass values as parameters instead of building queries with string concatenation.</p>
+<h3 id="mongodb">MongoDB</h3>
+<p>MongoDB is a document database that stores JSON-like documents. Use the <code>pymongo</code> package (<code>pip install pymongo</code>).</p>
+<pre><code class="language-python">from pymongo import MongoClient
+
+client = MongoClient("mongodb://localhost:27017")
+db = client["school"]
+students = db["students"]
+
+students.insert_one({"name": "Asha", "marks": 88})
+students.insert_many([{"name": "Ravi", "marks": 75}, {"name": "Meera", "marks": 92}])
+
+for doc in students.find({"marks": {"$gt": 80}}):
+    print(doc["name"], doc["marks"])
+
+students.update_one({"name": "Ravi"}, {"$set": {"marks": 80}})
+students.delete_one({"name": "Meera"})
+</code></pre>
+<h3 id="mysql">MySQL</h3>
+<p>For MySQL install a driver such as <code>mysql-connector-python</code>. A connection runs queries through a cursor.</p>
+<pre><code class="language-python">import mysql.connector
+
+conn = mysql.connector.connect(host="localhost", user="root", password="secret", database="school")
+cur = conn.cursor()
+
+cur.execute("CREATE TABLE IF NOT EXISTS student (id INT PRIMARY KEY AUTO_INCREMENT, name VARCHAR(50), marks INT)")
+cur.execute("INSERT INTO student (name, marks) VALUES (%s, %s)", ("Asha", 88))
+conn.commit()                       # save the change
+
+cur.execute("SELECT name, marks FROM student WHERE marks > %s", (80,))
+for name, marks in cur.fetchall():
+    print(name, marks)
+
+cur.close()
+conn.close()
+</code></pre>
+<p>The <code>%s</code> placeholders protect against SQL injection.</p>
+<h2 id="packages">Packages</h2>
+<img src="/blog/python/banner-packages.svg" alt="Packages section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>Code can be split across files (modules) and shared as packages. Python also ships with a large standard library.</p>
+<h3 id="modules">Modules</h3>
+<p>A module is a <code>.py</code> file. Import it to reuse its functions and classes.</p>
+<pre><code class="language-python"># mathutils.py
+def double(n):
+    return n * 2
+</code></pre>
+<pre><code class="language-python">import math
+from random import randint
+import mathutils as mu
+
+print(math.sqrt(16), randint(1, 6))
+print(mu.double(4))               # 8
+</code></pre>
+<p>A folder with an <code>__init__.py</code> file is a package. Install third-party packages with <code>pip install &#x3C;name></code>.</p>
+<h3 id="dsa-libraries">DSA Libraries</h3>
+<p>The standard library already includes tools that save time in problem solving.</p>
+<pre><code class="language-python">from collections import deque, Counter, defaultdict
+import heapq, bisect
+
+q = deque([1, 2, 3])
+q.appendleft(0); q.pop()          # O(1) at both ends
+
+print(Counter("banana"))          # Counter({'a': 3, 'n': 2, 'b': 1})
+
+graph = defaultdict(list)
+graph["A"].append("B")            # no KeyError for new keys
+
+heap = [5, 1, 3]
+heapq.heapify(heap)
+print(heapq.heappop(heap))        # 1 (smallest first)
+
+print(bisect.bisect_left([1, 3, 5, 7], 5))   # 2 (binary search position)
+</code></pre>
+<h3 id="python-gui">Python GUI</h3>
+<p><code>tkinter</code> comes with Python and builds desktop windows.</p>
+<pre><code class="language-python">import tkinter as tk
+
+def greet():
+    label.config(text=f"Hello, {entry.get()}!")
+
+root = tk.Tk()
+root.title("Greeter")
+entry = tk.Entry(root)
+entry.pack(padx=10, pady=5)
+tk.Button(root, text="Greet", command=greet).pack()
+label = tk.Label(root, text="")
+label.pack(pady=5)
+root.mainloop()                   # start the event loop
+</code></pre>
+<h2 id="data-science-with-python">Data Science with Python</h2>
+<img src="/blog/python/banner-datascience.svg" alt="Data Science with Python section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>These libraries turn Python into a tool for analysing data and building models. Install them with <code>pip install numpy pandas matplotlib seaborn statsmodels scikit-learn</code>.</p>
+<h3 id="numpy">Numpy</h3>
+<p>NumPy provides fast n-dimensional arrays and vectorised maths, which means operations apply to every element without a Python loop.</p>
+<pre><code class="language-python">import numpy as np
+
+a = np.array([1, 2, 3, 4])
+print(a * 2, a.mean(), a.sum())          # [2 4 6 8] 2.5 10
+m = np.arange(6).reshape(2, 3)
+print(m.shape, m.T.shape)                # (2, 3) (3, 2)
+print(m[:, 1])                           # second column
+print(np.zeros((2, 2)), np.linspace(0, 1, 5))
+print(a[a > 2])                          # boolean mask: [3 4]
+</code></pre>
+<h3 id="pandas">Pandas</h3>
+<p>Pandas works with tabular data through the <code>DataFrame</code>.</p>
+<pre><code class="language-python">import pandas as pd
+
+df = pd.DataFrame({"name": ["Asha", "Ravi", "Meera"],
+                   "marks": [88, 75, 92],
+                   "city": ["Pune", "Delhi", "Pune"]})
+print(df.head())
+print(df["marks"].mean())
+print(df[df["marks"] > 80])              # filter rows
+print(df.groupby("city")["marks"].mean())
+df["pass"] = df["marks"] >= 40           # new column
+# df = pd.read_csv("data.csv")           # load a file
+</code></pre>
+<h3 id="matplotlib">Matplotlib</h3>
+<p>Matplotlib draws charts.</p>
+<pre><code class="language-python">import matplotlib.pyplot as plt
+
+x = [1, 2, 3, 4]
+y = [2, 4, 9, 16]
+plt.plot(x, y, marker="o", label="growth")
+plt.title("Growth")
+plt.xlabel("Step"); plt.ylabel("Value")
+plt.legend()
+plt.show()            # or plt.savefig("growth.png")
+</code></pre>
+<p>Other common calls: <code>plt.bar()</code>, <code>plt.hist()</code>, <code>plt.scatter()</code> and <code>plt.subplots()</code> for several charts.</p>
+<h3 id="seaborn">Seaborn</h3>
+<p>Seaborn builds on Matplotlib and gives attractive statistical charts with less code, working directly with DataFrames.</p>
+<pre><code class="language-python">import seaborn as sns
+import matplotlib.pyplot as plt
+
+tips = sns.load_dataset("tips")                 # sample data
+sns.histplot(tips["total_bill"], kde=True)
+plt.show()
+sns.boxplot(data=tips, x="day", y="total_bill")
+plt.show()
+sns.heatmap(tips.corr(numeric_only=True), annot=True)
+plt.show()
+</code></pre>
+<h3 id="statsmodel">StatsModel</h3>
+<p><code>statsmodels</code> fits statistical models and prints detailed reports such as coefficients and p-values.</p>
+<pre><code class="language-python">import numpy as np
+import statsmodels.api as sm
+
+x = np.array([1, 2, 3, 4, 5])
+y = np.array([2.1, 4.2, 6.1, 8.3, 9.9])
+X = sm.add_constant(x)              # adds the intercept term
+model = sm.OLS(y, X).fit()          # ordinary least squares
+print(model.summary())              # R-squared, coefficients, p-values
+print(model.params)
+</code></pre>
+<h3 id="model-building">Model Building</h3>
+<img src="/blog/python/pipeline.svg" alt="Diagram of the data science workflow" width="600" height="176" loading="lazy" decoding="async">
+<p>The usual machine-learning workflow with scikit-learn: split the data, train a model, then evaluate it on data it has not seen.</p>
+<pre><code class="language-python">from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_squared_error
+import numpy as np
+
+X = np.arange(1, 21).reshape(-1, 1)
+y = 3 * X.ravel() + 5 + np.random.randn(20)
+
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=42)
+model = LinearRegression().fit(X_train, y_train)
+pred = model.predict(X_test)
+print("coef:", model.coef_, "MSE:", mean_squared_error(y_test, pred))
+</code></pre>
+<p>Steps: collect and clean data, choose features, split, train, evaluate, tune, and only then deploy.</p>
+<h3 id="tensorflow">TensorFlow</h3>
+<p>TensorFlow, with its Keras API, builds neural networks.</p>
+<pre><code class="language-python">import tensorflow as tf
+
+model = tf.keras.Sequential([
+    tf.keras.layers.Dense(16, activation="relu", input_shape=(4,)),
+    tf.keras.layers.Dense(1, activation="sigmoid"),
+])
+model.compile(optimizer="adam", loss="binary_crossentropy", metrics=["accuracy"])
+# model.fit(X_train, y_train, epochs=10, validation_split=0.2)
+# model.evaluate(X_test, y_test)
+model.summary()
+</code></pre>
+<h3 id="pytorch">PyTorch</h3>
+<p>PyTorch builds models from tensors and modules, and you write the training loop yourself.</p>
+<pre><code class="language-python">import torch
+import torch.nn as nn
+
+model = nn.Sequential(nn.Linear(4, 16), nn.ReLU(), nn.Linear(16, 1))
+loss_fn = nn.MSELoss()
+optimizer = torch.optim.Adam(model.parameters(), lr=0.01)
+
+X = torch.randn(32, 4)
+y = torch.randn(32, 1)
+for epoch in range(5):
+    optimizer.zero_grad()        # clear old gradients
+    loss = loss_fn(model(X), y)  # forward pass
+    loss.backward()              # compute gradients
+    optimizer.step()             # update weights
+    print(epoch, loss.item())
+</code></pre>
+<h2 id="web-development-with-python">Web Development with Python</h2>
+<img src="/blog/python/banner-web.svg" alt="Web Development with Python section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>Python has two popular web frameworks: Flask (small and flexible) and Django (full-featured).</p>
+<h3 id="flask">Flask</h3>
+<p>Flask is a micro-framework. Install it with <code>pip install flask</code>.</p>
+<pre><code class="language-python">from flask import Flask, request
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "Hello from Flask"
+
+@app.route("/hello/&#x3C;name>")
+def hello(name):
+    return f"Hello, {name}!"
+
+@app.route("/add", methods=["POST"])
+def add():
+    data = request.get_json()
+    return {"sum": data["a"] + data["b"]}
+
+if __name__ == "__main__":
+    app.run(debug=True)       # http://127.0.0.1:5000
+</code></pre>
+<h3 id="django">Django</h3>
+<img src="/blog/python/django-flow.svg" alt="Diagram of how a Django request travels through urls, view, model and template" width="600" height="268" loading="lazy" decoding="async">
+<p>Django follows the Model-Template-View pattern and includes an admin site, ORM and authentication.</p>
+<pre><code class="language-bash">pip install django
+django-admin startproject mysite
+cd mysite
+python manage.py startapp blog
+python manage.py migrate
+python manage.py runserver
+</code></pre>
+<pre><code class="language-python"># blog/views.py
+from django.http import HttpResponse
+def home(request):
+    return HttpResponse("Hello from Django")
+
+# blog/urls.py  (include it from mysite/urls.py)
+from django.urls import path
+from . import views
+urlpatterns = [path("", views.home)]
+</code></pre>
+<p>Add <code>"blog"</code> to <code>INSTALLED_APPS</code> in <code>settings.py</code> so Django finds the app.</p>
+<h3 id="django-orm">Django ORM</h3>
+<p>The ORM lets you work with the database using Python classes instead of SQL.</p>
+<pre><code class="language-python"># blog/models.py
+from django.db import models
+
+class Post(models.Model):
+    title = models.CharField(max_length=200)
+    body = models.TextField()
+    published = models.BooleanField(default=False)
+    created = models.DateTimeField(auto_now_add=True)
+</code></pre>
+<pre><code class="language-bash">python manage.py makemigrations
+python manage.py migrate
+</code></pre>
+<pre><code class="language-python">Post.objects.create(title="Hello", body="First post")
+Post.objects.all()
+Post.objects.filter(published=True).order_by("-created")
+post = Post.objects.get(pk=1)
+post.title = "Updated"; post.save()
+post.delete()
+</code></pre>
+<h3 id="jinja2-templating">Jinja2 Templating</h3>
+<p>Jinja2 (used by Flask) fills HTML templates with data.</p>
+<pre><code class="language-html">&#x3C;!-- templates/list.html -->
+&#x3C;h1>{{ title }}&#x3C;/h1>
+&#x3C;ul>
+  {% for item in items %}
+    &#x3C;li>{{ item.name|upper }}&#x3C;/li>
+  {% else %}
+    &#x3C;li>No items&#x3C;/li>
+  {% endfor %}
+&#x3C;/ul>
+</code></pre>
+<pre><code class="language-python">from flask import render_template
+
+@app.route("/list")
+def show():
+    return render_template("list.html", title="Items", items=[{"name": "pen"}, {"name": "book"}])
+</code></pre>
+<p><code>{{ }}</code> prints a value, <code>{% %}</code> runs logic, and filters such as <code>|upper</code> transform values. Jinja2 escapes HTML by default.</p>
+<h3 id="django-templates">Django Templates</h3>
+<p>Django has its own template language with similar syntax.</p>
+<pre><code class="language-html">&#x3C;!-- blog/templates/blog/list.html -->
+{% extends "base.html" %}
+{% block content %}
+  &#x3C;h1>Posts&#x3C;/h1>
+  {% for post in posts %}
+    &#x3C;h2>{{ post.title }}&#x3C;/h2>
+    &#x3C;p>{{ post.body|truncatewords:20 }}&#x3C;/p>
+  {% empty %}
+    &#x3C;p>No posts yet.&#x3C;/p>
+  {% endfor %}
+{% endblock %}
+</code></pre>
+<pre><code class="language-python">from django.shortcuts import render
+def post_list(request):
+    return render(request, "blog/list.html", {"posts": Post.objects.filter(published=True)})
+</code></pre>
+<p><code>{% extends %}</code> and <code>{% block %}</code> let pages share one layout.</p>
+<h3 id="rest-api">REST API</h3>
+<img src="/blog/python/rest.svg" alt="Table of REST methods and their usual status codes" width="600" height="270" loading="lazy" decoding="async">
+<p>A REST API exposes resources over HTTP using standard methods: <code>GET</code> (read), <code>POST</code> (create), <code>PUT</code>/<code>PATCH</code> (update) and <code>DELETE</code> (remove). Data usually travels as JSON, and the response status code reports the result (200 OK, 201 Created, 404 Not Found).</p>
+<pre><code class="language-python">from flask import Flask, jsonify, request
+
+app = Flask(__name__)
+books = [{"id": 1, "title": "Python 101"}]
+
+@app.get("/api/books")
+def list_books():
+    return jsonify(books)
+
+@app.post("/api/books")
+def add_book():
+    book = request.get_json()
+    book["id"] = len(books) + 1
+    books.append(book)
+    return jsonify(book), 201
+</code></pre>
+<h3 id="build-api-with-drf">Build API with DRF</h3>
+<p>Django REST Framework (<code>pip install djangorestframework</code>) builds APIs on top of Django models.</p>
+<pre><code class="language-python"># settings.py: add "rest_framework" to INSTALLED_APPS
+
+# blog/serializers.py
+from rest_framework import serializers
+from .models import Post
+
+class PostSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Post
+        fields = ["id", "title", "body", "published"]
+
+# blog/views.py
+from rest_framework import viewsets
+class PostViewSet(viewsets.ModelViewSet):
+    queryset = Post.objects.all()
+    serializer_class = PostSerializer
+
+# blog/urls.py
+from rest_framework.routers import DefaultRouter
+router = DefaultRouter()
+router.register("posts", PostViewSet)
+urlpatterns = router.urls
+</code></pre>
+<p>This gives list, create, retrieve, update and delete endpoints under <code>/posts/</code> with a few lines of code.</p>
+<h2 id="python-practice">Python Practice</h2>
+<img src="/blog/python/banner-practice.svg" alt="Python Practice section banner" width="600" height="120" loading="lazy" decoding="async">
+<p>Reading is only half of learning. Practise until the syntax feels automatic.</p>
+<h3 id="quiz">Quiz</h3>
+<p>Test yourself with the <a href="/gate/">practice hub</a>. Each question has an explanation.</p>
+<h3 id="practice-problems">Practice Problems</h3>
+<p>Try each problem yourself first, then compare with the sample solution.</p>
+<ol>
+<li><strong>Reverse a string.</strong> <code>s[::-1]</code></li>
+<li><strong>Check for a palindrome.</strong></li>
+</ol>
+<pre><code class="language-python">def is_palindrome(s):
+    s = s.lower()
+    return s == s[::-1]
+</code></pre>
+<ol start="3">
+<li><strong>Count word frequency.</strong></li>
+</ol>
+<pre><code class="language-python">from collections import Counter
+print(Counter("to be or not to be".split()))
+</code></pre>
+<ol start="4">
+<li><strong>FizzBuzz for 1 to 15.</strong></li>
+</ol>
+<pre><code class="language-python">for i in range(1, 16):
+    print("FizzBuzz" if i % 15 == 0 else "Fizz" if i % 3 == 0 else "Buzz" if i % 5 == 0 else i)
+</code></pre>
+<ol start="5">
+<li><strong>Find the second largest number in a list.</strong></li>
+</ol>
+<pre><code class="language-python">def second_largest(nums):
+    return sorted(set(nums))[-2]
+</code></pre>
+<h3 id="interview-q--a">Interview Q &#x26; A</h3>
+<p><strong>What is the difference between a list and a tuple?</strong> A list is mutable; a tuple is immutable and can be used as a dictionary key.</p>
+<p><strong>What are mutable and immutable types?</strong> Mutable objects (list, dict, set) can change in place. Immutable ones (int, str, tuple) cannot.</p>
+<p><strong>What is the difference between <code>==</code> and <code>is</code>?</strong> <code>==</code> compares values; <code>is</code> checks whether two names refer to the same object.</p>
+<p><strong>What is a decorator?</strong> A function that wraps another function to add behaviour, applied with <code>@name</code>.</p>
+<p><strong>What are <code>*args</code> and <code>**kwargs</code>?</strong> <code>*args</code> collects extra positional arguments into a tuple; <code>**kwargs</code> collects extra keyword arguments into a dictionary.</p>
+<p><strong>What is a list comprehension?</strong> A short way to build a list: <code>[x * x for x in range(5)]</code>.</p>
+<p><strong>What does the GIL do?</strong> The Global Interpreter Lock lets only one thread run Python bytecode at a time in CPython, so CPU-bound work uses multiple processes instead of threads.</p>
+<p><strong>What is the difference between a shallow and a deep copy?</strong> A shallow copy copies the outer container but shares inner objects; <code>copy.deepcopy()</code> copies everything.</p>
+<p><strong>What is <code>__init__</code>?</strong> The constructor method that runs when an object is created.</p>
+<p><strong>How is memory managed?</strong> Python uses reference counting plus a garbage collector for reference cycles.</p>  </div> </div> </article> </div> </div> </div>  <script type="module" src="/_astro/ReadingShell.astro_astro_type_script_index_0_lang.C6I7gDun.js"></script> <script type="application/json" id="guide-walks">{"variables":{"code":"x = 10\nname = \"Asha\"\nx = x + 5\nx = \"now text\"\nprint(x, name)","steps":[{"line":1,"note":"Python creates the value 10 and the name x now points to it.","vars":{"x":"10"},"out":""},{"line":2,"note":"A second name, name, points to the text \"Asha\".","vars":{"x":"10","name":"\"Asha\""},"out":""},{"line":3,"note":"x + 5 is worked out first (10 + 5 = 15), then x is re-pointed to 15.","vars":{"x":"15","name":"\"Asha\""},"out":""},{"line":4,"note":"A name can point to any type. x now points to text instead of a number.","vars":{"x":"\"now text\"","name":"\"Asha\""},"out":""},{"line":5,"note":"print shows both values, separated by a space.","vars":{"x":"\"now text\"","name":"\"Asha\""},"out":"now text Asha"}]},"conditions":{"code":"marks = 72\nif marks >= 90:\n    grade = \"A\"\nelif marks >= 60:\n    grade = \"B\"\nelse:\n    grade = \"C\"\nprint(grade)","steps":[{"line":1,"note":"marks is set to 72.","vars":{"marks":"72"},"out":""},{"line":2,"note":"Is 72 >= 90? No, so the indented block under this if is skipped.","vars":{"marks":"72"},"out":""},{"line":4,"note":"Is 72 >= 60? Yes, so this branch runs. The else branch will be skipped.","vars":{"marks":"72"},"out":""},{"line":5,"note":"grade is set to \"B\".","vars":{"marks":"72","grade":"\"B\""},"out":""},{"line":8,"note":"Only the first true branch ran. print shows the grade.","vars":{"marks":"72","grade":"\"B\""},"out":"B"}]},"loops":{"code":"total = 0\nfor i in range(1, 4):\n    total = total + i\nprint(total)","steps":[{"line":1,"note":"total starts at 0.","vars":{"total":"0"},"out":""},{"line":2,"note":"range(1, 4) gives 1, 2, 3. The first time round, i is 1.","vars":{"total":"0","i":"1"},"out":""},{"line":3,"note":"total = 0 + 1, so total becomes 1.","vars":{"total":"1","i":"1"},"out":""},{"line":2,"note":"Back to the top of the loop. i is now 2.","vars":{"total":"1","i":"2"},"out":""},{"line":3,"note":"total = 1 + 2, so total becomes 3.","vars":{"total":"3","i":"2"},"out":""},{"line":2,"note":"The last round. i is 3.","vars":{"total":"3","i":"3"},"out":""},{"line":3,"note":"total = 3 + 3, so total becomes 6.","vars":{"total":"6","i":"3"},"out":""},{"line":4,"note":"The loop has run out of numbers, so it ends. print shows 6.","vars":{"total":"6","i":"3"},"out":"6"}]},"functions":{"code":"def area(w, h=1):\n    return w * h\nprint(area(3, 4))\nprint(area(5))","steps":[{"line":1,"note":"def only stores the function. Nothing runs yet.","vars":{"area":"function"},"out":""},{"line":3,"note":"area(3, 4) is called. Python sends 3 to w and 4 to h.","vars":{"area":"function","w":"3","h":"4"},"out":""},{"line":2,"note":"return sends back 3 * 4 = 12 to the caller.","vars":{"area":"function","w":"3","h":"4"},"out":""},{"line":3,"note":"print shows the returned value.","vars":{"area":"function"},"out":"12"},{"line":4,"note":"area(5) gives only w. h was not given, so it uses its default value 1.","vars":{"area":"function","w":"5","h":"1"},"out":"12"},{"line":2,"note":"5 * 1 = 5 is returned and printed.","vars":{"area":"function","w":"5","h":"1"},"out":"12\n5"}]},"lists":{"code":"nums = [3, 1, 2]\nnums.append(4)\nnums.sort()\nprint(nums[0], len(nums))","steps":[{"line":1,"note":"A list with three items is created.","vars":{"nums":"[3, 1, 2]"},"out":""},{"line":2,"note":"append adds 4 at the end of the same list.","vars":{"nums":"[3, 1, 2, 4]"},"out":""},{"line":3,"note":"sort rearranges the list in place, smallest first.","vars":{"nums":"[1, 2, 3, 4]"},"out":""},{"line":4,"note":"nums[0] is the first item (1) and len(nums) counts the items (4).","vars":{"nums":"[1, 2, 3, 4]"},"out":"1 4"}]},"exceptions":{"code":"try:\n    n = int(\"abc\")\n    print(10 / n)\nexcept ValueError:\n    print(\"Not a number\")\nfinally:\n    print(\"Done\")","steps":[{"line":1,"note":"Python starts running the try block.","vars":{},"out":""},{"line":2,"note":"int(\"abc\") cannot work, so it raises a ValueError. The rest of the try block is skipped.","vars":{},"out":""},{"line":4,"note":"Python looks for a matching except. ValueError matches.","vars":{},"out":""},{"line":5,"note":"The handler runs, so the program does not crash.","vars":{},"out":"Not a number"},{"line":7,"note":"finally always runs, whether or not there was an error.","vars":{},"out":"Not a number\nDone"}]},"oop":{"code":"class Animal:\n    def __init__(self, name):\n        self.name = name\n    def speak(self):\n        return self.name + \" makes a sound\"\nclass Dog(Animal):\n    def speak(self):\n        return self.name + \" barks\"\npet = Dog(\"Rex\")\nprint(pet.speak())","steps":[{"line":1,"note":"The Animal class (a blueprint) is created.","vars":{"Animal":"class"},"out":""},{"line":6,"note":"Dog is created as a child of Animal, so it inherits everything Animal has.","vars":{"Animal":"class","Dog":"class"},"out":""},{"line":9,"note":"Dog(\"Rex\") makes an object. Dog has no __init__, so it uses Animal's, which stores the name.","vars":{"Animal":"class","Dog":"class","pet":"Dog(name=\"Rex\")"},"out":""},{"line":10,"note":"pet.speak() finds speak in Dog first, so the overriding version runs.","vars":{"Animal":"class","Dog":"class","pet":"Dog(name=\"Rex\")"},"out":""},{"line":8,"note":"It returns \"Rex barks\", which print shows.","vars":{"Animal":"class","Dog":"class","pet":"Dog(name=\"Rex\")"},"out":"Rex barks"}]}}</script> </main> <footer class="border-t border-slate-200 bg-slate-50"> <div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl ">  <div class="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5"> <div class="sm:col-span-2 lg:col-span-2"> <a href="/" class="flex items-center gap-2 font-display text-lg font-semibold text-slate-900"> <span class="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 text-white"> <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M17.7 6.3l-2.4 2.4M8.7 15.3l-2.4 2.4"/></svg> </span> PlacementClass </a> <p class="mt-4 max-w-sm text-sm text-slate-600">PlacementClass is placement prep that feels like a game — aptitude, DSA, CS fundamentals, company-wise question banks and exam-style practice for Indian campus placements. Free to start.</p> </div> <div> <h2 class="text-sm font-semibold text-slate-900">Learn</h2> <ul class="mt-4 space-y-3"> <li> <a href="/courses" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Courses </a> </li><li> <a href="/gate" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> GATE PYQ practice </a> </li><li> <a href="/jobs" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Freshers jobs </a> </li><li> <a href="/blog" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Blog </a> </li> </ul> </div><div> <h2 class="text-sm font-semibold text-slate-900">Community</h2> <ul class="mt-4 space-y-3"> <li> <a href="https://www.youtube.com/@gate_da_ai" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> YouTube channel </a> </li><li> <a href="https://t.me/+HFZxFc_4boxhOGZl" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> Telegram group </a> </li><li> <a href="https://whatsapp.com/channel/0029VbE1PfL4Y9lqbWKm8v2D" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> WhatsApp channel </a> </li><li> <a href="https://www.instagram.com/puneet.gate/" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> Instagram </a> </li><li> <a href="https://www.linkedin.com/in/puneet-kansal-b077111a" class="text-sm text-slate-600 transition-colors hover:text-brand-700" target="_blank" rel="noopener"> LinkedIn </a> </li> </ul> </div><div> <h2 class="text-sm font-semibold text-slate-900">Site</h2> <ul class="mt-4 space-y-3"> <li> <a href="/about" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> About </a> </li><li> <a href="/faq" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> FAQ </a> </li><li> <a href="/contact" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Contact </a> </li><li> <a href="/privacy" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Privacy policy </a> </li><li> <a href="/terms" class="text-sm text-slate-600 transition-colors hover:text-brand-700"> Terms of use </a> </li> </ul> </div> </div> <div class="flex flex-col items-start justify-between gap-3 border-t border-slate-200 py-6 sm:flex-row sm:items-center"> <p class="text-sm text-slate-500">© 2026 PlacementClass. All rights reserved.</p> </div>  </div> </footer>  <astro-island uid="ZLxkqa" component-url="/_astro/ToastHost.9-GZtF43.js" component-export="default" renderer-url="/_astro/client.D3UIzsV8.js" props="{}" ssr client="idle" opts="{&quot;name&quot;:&quot;ToastHost&quot;,&quot;value&quot;:true}" await-children><div role="status" aria-live="polite" class="pointer-events-none fixed inset-x-0 top-20 z-[70] flex flex-col items-center gap-2 px-4 sm:top-auto sm:bottom-4"></div><!--astro:end--></astro-island> </body></html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" width="600" height="230" role="img" aria-label="Banner: Learn Python, from first line to real projects, with a small code example">
+<style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.m{font-family:ui-monospace,Menlo,Consolas,monospace}@media (prefers-reduced-motion:reduce){.mv{display:none}}</style>
+<rect width="600" height="230" rx="18" fill="#f8fafc"/><rect x=".75" y=".75" width="598.5" height="228.5" rx="17.5" fill="none" stroke="#cbd5e1"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+<rect width="600" height="230" rx="18" fill="url(#g)"/>
+<text x="36" y="80" font-size="46" font-weight="800" fill="#fff">Learn Python</text><text x="36" y="116" font-size="18" fill="#c7d2fe">From first line to real projects, step by step</text>
+<g class="m" font-size="14" fill="#e0e7ff"><rect x="300" y="132" width="264" height="74" rx="10" fill="#1e1b4b" opacity=".75"/>
+<text x="316" y="156" fill="#a5b4fc">for n in range(3):</text><text x="316" y="178" fill="#fde68a">    print("hello", n)</text><text x="316" y="198" fill="#86efac">hello 0 · hello 1 · hello 2<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35;0.5;0.9;1" dur="6s" repeatCount="indefinite"/></text></g>
+<g font-size="26" fill="#fff" opacity=".22" class="m"><text x="420" y="60">{ }</text><text x="500" y="100">[ ]</text><text x="540" y="48">=</text></g>
+<g class="mv"><circle cx="60" cy="176" r="7" fill="#f59e0b"><animate attributeName="cy" values="176;150;176" dur="3s" repeatCount="indefinite"/></circle><circle cx="92" cy="190" r="5" fill="#a5b4fc"><animate attributeName="cy" values="190;170;190" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="124" cy="178" r="6" fill="#86efac"><animate attributeName="cy" values="178;158;178" dur="3.6s" repeatCount="indefinite"/></circle></g>
+</svg>

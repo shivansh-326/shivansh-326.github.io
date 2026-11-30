@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 296" width="600" height="296" role="img" aria-label="Flowchart: try runs, then either except if an error occurs or else if not, and finally always runs">
+<style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.m{font-family:ui-monospace,Menlo,Consolas,monospace}@media (prefers-reduced-motion:reduce){.mv{display:none}}</style>
+<rect width="600" height="296" rx="18" fill="#f8fafc"/><rect x=".75" y=".75" width="598.5" height="294.5" rx="17.5" fill="none" stroke="#cbd5e1"/>
+<text x="300" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">How try, except, else and finally run</text>
+<rect x="215" y="44" width="170" height="46" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/><text x="300.0" y="73.3" text-anchor="middle" font-size="18" font-weight="600" fill="#4f46e5" class="m">try:</text>
+<path d="M300 90 V114" stroke="#475569" stroke-width="2.5"/><path d="M300 126 l-7 -12 h14z" fill="#475569" transform="rotate(180 300 120)"/>
+<path d="M300 114 L360 144 L300 174 L240 144 Z" fill="#fff" stroke="#475569" stroke-width="2"/><text x="300" y="149" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">error?</text>
+<rect x="30" y="120" width="150" height="48" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.5"/><text x="105.0" y="149.95" text-anchor="middle" font-size="17" font-weight="600" fill="#e11d48" class="m">except</text><rect x="420" y="120" width="150" height="48" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/><text x="495.0" y="149.95" text-anchor="middle" font-size="17" font-weight="600" fill="#059669" class="m">else</text>
+<path d="M240 144 H180" stroke="#e11d48" stroke-width="2.5"/><text x="210" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#e11d48">yes</text>
+<path d="M360 144 H420" stroke="#059669" stroke-width="2.5"/><text x="390" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">no</text>
+<path d="M105 168 V212 H215" stroke="#475569" stroke-width="2.5" fill="none"/><path d="M495 168 V212 H385" stroke="#475569" stroke-width="2.5" fill="none"/>
+<rect x="215" y="190" width="170" height="46" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/><text x="300.0" y="219.3" text-anchor="middle" font-size="18" font-weight="600" fill="#b45309" class="m">finally</text>
+<path d="M300 236 V262" stroke="#475569" stroke-width="2.5"/><text x="300" y="282" text-anchor="middle" font-size="15" fill="#475569">program continues</text>
+<circle r="8" fill="#e11d48" class="mv" opacity="0"><animateMotion dur="8s" repeatCount="indefinite" keyTimes="0;1" path="M300 92 V114 L240 144 H105 V212 H215 L300 213 V262"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.48;0.5;1" dur="8s" repeatCount="indefinite"/></circle>
+<circle r="8" fill="#059669" class="mv" opacity="0"><animateMotion dur="8s" repeatCount="indefinite" begin="0s" keyTimes="0;1" path="M300 92 V114 L360 144 H495 V212 H385 L300 213 V262"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5;0.52;1" dur="8s" repeatCount="indefinite"/></circle>
+</svg>
