@@ -1,0 +1,111 @@
+# PlacementClass
+
+> PlacementClass is placement prep that feels like a game — aptitude, DSA, CS fundamentals, company-wise question banks and exam-style practice for Indian campus placements. Free to start.
+
+PlacementClass is a free study site for Indian students: GATE Computer Science (CS) and GATE Data Science & AI (DA) previous year questions with worked solutions, timed GATE-style practice tests, placement-prep courses, study guides and a freshers jobs board. Everything listed here is free to read without an account.
+
+## GATE Computer Science & IT (GATE-CS) previous year questions
+
+3,623 questions from GATE 1991–2025, sorted by syllabus subject and topic, each with the answer and a worked solution.
+
+- [All GATE-CS PYQ subjects](https://www.placementclass.com/gate/cs/pyq/)
+- [Engineering Mathematics PYQ](https://www.placementclass.com/gate/cs/pyq/engineering-mathematics/): 618 questions, 1991–2025
+- [Digital Logic PYQ](https://www.placementclass.com/gate/cs/pyq/digital-logic/): 275 questions, 1991–2025
+- [Computer Organization & Architecture PYQ](https://www.placementclass.com/gate/cs/pyq/computer-organization/): 247 questions, 1991–2025
+- [Programming & Data Structures PYQ](https://www.placementclass.com/gate/cs/pyq/programming-and-data-structures/): 355 questions, 1991–2025
+- [Algorithms PYQ](https://www.placementclass.com/gate/cs/pyq/algorithms/): 290 questions, 1991–2025
+- [Theory of Computation PYQ](https://www.placementclass.com/gate/cs/pyq/theory-of-computation/): 291 questions, 1991–2025
+- [Compiler Design PYQ](https://www.placementclass.com/gate/cs/pyq/compiler-design/): 200 questions, 1991–2025
+- [Operating Systems PYQ](https://www.placementclass.com/gate/cs/pyq/operating-systems/): 297 questions, 1991–2025
+- [Databases PYQ](https://www.placementclass.com/gate/cs/pyq/databases/): 271 questions, 1991–2025
+- [Computer Networks PYQ](https://www.placementclass.com/gate/cs/pyq/computer-networks/): 211 questions, 1992–2025
+- [General Aptitude PYQ](https://www.placementclass.com/gate/cs/pyq/general-aptitude/): 270 questions, 2010–2025
+- [Beyond the Current Syllabus PYQ](https://www.placementclass.com/gate/cs/pyq/beyond-syllabus/): 298 questions, 1991–2025
+
+## GATE-CS timed practice tests
+
+73 topic-wise tests with 730 multiple-choice questions. GATE-style marking: 1 mark (Easy/Medium) or 2 marks (Hard), minus one third for a wrong answer; 2 minutes per question; full solutions after submitting.
+
+- [All GATE-CS practice tests](https://www.placementclass.com/gate/cs/practice-test/)
+- [Engineering Mathematics practice tests](https://www.placementclass.com/gate/cs/practice-test/engineering-mathematics/): 16 tests
+- [Digital Logic practice tests](https://www.placementclass.com/gate/cs/practice-test/digital-logic/): 4 tests
+- [Computer Organization and Architecture practice tests](https://www.placementclass.com/gate/cs/practice-test/computer-organization-and-architecture/): 6 tests
+- [Programming and Data Structures practice tests](https://www.placementclass.com/gate/cs/practice-test/programming-and-data-structures/): 8 tests
+- [Algorithms practice tests](https://www.placementclass.com/gate/cs/practice-test/algorithms/): 10 tests
+- [Theory of Computation practice tests](https://www.placementclass.com/gate/cs/practice-test/theory-of-computation/): 4 tests
+- [Compiler Design practice tests](https://www.placementclass.com/gate/cs/practice-test/compiler-design/): 6 tests
+- [Operating System practice tests](https://www.placementclass.com/gate/cs/practice-test/operating-system/): 6 tests
+- [Databases practice tests](https://www.placementclass.com/gate/cs/practice-test/databases/): 6 tests
+- [Computer Networks practice tests](https://www.placementclass.com/gate/cs/practice-test/computer-networks/): 7 tests
+
+## GATE Data Science & AI (GATE-DA) previous year questions
+
+1,326 questions from GATE 1991–2025, sorted by syllabus subject and topic, each with the answer and a worked solution.
+
+- [All GATE-DA PYQ subjects](https://www.placementclass.com/gate/da/pyq/)
+- [Probability & Statistics PYQ](https://www.placementclass.com/gate/da/pyq/probability-and-statistics/): 162 questions, 1991–2025
+- [Linear Algebra PYQ](https://www.placementclass.com/gate/da/pyq/linear-algebra/): 97 questions, 1993–2025
+- [Calculus & Optimization PYQ](https://www.placementclass.com/gate/da/pyq/calculus-and-optimization/): 42 questions, 1993–2025
+- [Programming, Data Structures & Algorithms PYQ](https://www.placementclass.com/gate/da/pyq/programming-dsa/): 416 questions, 1991–2025
+- [Database Management & Warehousing PYQ](https://www.placementclass.com/gate/da/pyq/databases-and-warehousing/): 234 questions, 1991–2025
+- [Machine Learning PYQ](https://www.placementclass.com/gate/da/pyq/machine-learning/): 19 questions, 2024–2025
+- [Artificial Intelligence PYQ](https://www.placementclass.com/gate/da/pyq/artificial-intelligence/): 86 questions, 1991–2025
+- [General Aptitude PYQ](https://www.placementclass.com/gate/da/pyq/general-aptitude/): 270 questions, 2010–2025
+
+## GATE-DA timed practice tests
+
+38 topic-wise tests with 380 multiple-choice questions. GATE-style marking: 1 mark (Easy/Medium) or 2 marks (Hard), minus one third for a wrong answer; 2 minutes per question; full solutions after submitting.
+
+- [All GATE-DA practice tests](https://www.placementclass.com/gate/da/practice-test/)
+- [Probability and Statistics practice tests](https://www.placementclass.com/gate/da/practice-test/probability-and-statistics/): 5 tests
+- [Linear Algebra practice tests](https://www.placementclass.com/gate/da/practice-test/linear-algebra/): 5 tests
+- [Calculus and Optimization practice tests](https://www.placementclass.com/gate/da/practice-test/calculus-and-optimization/): 3 tests
+- [Programming, Data Structures and Algorithms practice tests](https://www.placementclass.com/gate/da/practice-test/programming-data-structures-and-algorithms/): 9 tests
+- [Database Management and Warehousing practice tests](https://www.placementclass.com/gate/da/practice-test/database-management-and-warehousing/): 7 tests
+- [Machine Learning practice tests](https://www.placementclass.com/gate/da/practice-test/machine-learning/): 6 tests
+- [Artificial Intelligence practice tests](https://www.placementclass.com/gate/da/practice-test/artificial-intelligence/): 3 tests
+
+## Courses
+
+- [All courses](https://www.placementclass.com/courses/)
+- [Aptitude Foundations](https://www.placementclass.com/courses/aptitude-foundations/): Quantitative aptitude, logical reasoning and verbal ability — the first round of nearly every placement drive. (in production)
+- [Claude Code](https://www.placementclass.com/courses/claude-code/): Agentic coding with Claude Code — driving a terminal agent through real repositories, reviewing what it writes, and shipping work you can still explain in an interview. (in production)
+- [Data Analytics](https://www.placementclass.com/courses/data-analytics/): Turn raw data into a decision — Excel, SQL, Power BI and Tableau, plus the storytelling half that separates an analyst from a chart generator. (in production)
+- [Data Science](https://www.placementclass.com/courses/data-science/): The full data-science path — statistics, Python, pandas, feature engineering and machine learning — built around the projects and questions that come up in fresher interviews. (in production)
+- [Data Structures & Algorithms](https://www.placementclass.com/courses/dsa/): The data-structures half of the DSA track — arrays through graphs and dynamic programming — building on the complexity foundations that are already live. (in production)
+- [DBMS & SQL](https://www.placementclass.com/courses/dbms-sql/): Relational databases end to end — ER modelling, normalization, SQL querying, transactions and indexing — the way placement and GATE questions test them. (in production)
+- [DevOps Course](https://www.placementclass.com/courses/devops/): How working code reaches real users — Git, Linux, Docker, CI/CD pipelines, cloud basics and monitoring, explained from a fresher's starting point. (in production)
+- [DSA Complete Course](https://www.placementclass.com/courses/dsa-complete/): Data structures and algorithms from first principles — complexity analysis, core structures, and previous-year questions worked out step by step.
+- [GATE Preparation](https://www.placementclass.com/courses/gate/): A structured GATE CS & DA track — the core subjects, the exam's own framing, and previous-year questions worked out rather than just listed. (in production)
+- [Generative AI](https://www.placementclass.com/courses/generative-ai/): LLMs from the user's side to the builder's — prompting, embeddings, RAG, agents and evaluation, with the project work that actually survives an interview question. (in production)
+- [Interview & Soft Skills](https://www.placementclass.com/courses/interview-soft-skills/): The non-technical half of getting placed — a standout resume, confident HR answers, group discussions and communication that turns shortlists into offers. (in production)
+- [MERN Full Stack](https://www.placementclass.com/courses/mern-full-stack/): MongoDB, Express, React and Node built into one deployed application — the full-stack project that gives a fresher resume something concrete to point at. (in production)
+- [n8n Automation](https://www.placementclass.com/courses/n8n/): Build real automations with n8n — triggers, nodes, APIs, error handling and AI agent workflows, plus the self-hosted deployment that makes it a portfolio project. (in production)
+- [Operating Systems Essentials](https://www.placementclass.com/courses/operating-systems/): The OS concepts interviewers actually ask about — processes, scheduling, synchronization, deadlocks and memory management — with placement and GATE framing. (in production)
+- [Programming Languages](https://www.placementclass.com/courses/languages/): C, C++, Java and Python side by side — one set of programming ideas, four syntaxes, so you can walk into any coding round and use whichever the company allows. (in production)
+- [TCS NQT Complete Prep](https://www.placementclass.com/courses/tcs-nqt-prep/): A pattern-wise track for the TCS NQT — numerical, verbal and reasoning ability plus programming logic and the coding round, mapped to the real test. (in production)
+- [The Complete Python for GATEDA](https://www.placementclass.com/courses/python-complete/): Python from the ground up — syntax, data structures and OOP — built for placement coding rounds and the GATE DA paper, with practice and PYQs throughout. (in production)
+
+## Study guides
+
+- [GATE CS Complete Guide](https://www.placementclass.com/blog/subjects/gate-cs/): The full GATE Computer Science syllabus in order: digital logic, maths, TOC, compilers, COA, DBMS, OS, networks, DSA and aptitude.
+- [GATE DA Complete Guide](https://www.placementclass.com/blog/subjects/gate-da/): The full GATE Data Science and AI syllabus in order: maths, Python DSA, machine learning, AI, databases, data warehousing and aptitude.
+- [Python Tutorial](https://www.placementclass.com/blog/subjects/python/): Learn Python step by step: fundamentals, data structures, OOP, databases, data science, web development and interview practice.
+
+## Blog
+
+- [All articles](https://www.placementclass.com/blog/)
+- [DBMS and SQL Interview Questions Freshers Should Expect](https://www.placementclass.com/blog/dbms-sql-interview-questions-freshers/): Normalization, ACID, indexing, joins and isolation levels — the DBMS concepts that come up in nearly every placement interview, with answers that explain rather than recite.
+- [The Fresher Resume: One Page, No Objective, Real Projects](https://www.placementclass.com/blog/fresher-resume-that-gets-shortlisted/): What actually belongs on a fresher's resume, what to cut, and how to write project bullets that survive a ten-second scan.
+- [How to Prepare for the TCS NQT (Without Guessing at the Pattern)](https://www.placementclass.com/blog/tcs-nqt-preparation-guide/): A practical preparation approach for the TCS National Qualifier Test — the four areas to drill, how to pace yourself, and where to check the pattern that actually applies to your cycle.
+- [The Operating Systems Questions Freshers Actually Get Asked](https://www.placementclass.com/blog/os-interview-questions-freshers/): Process vs thread, deadlock, paging, scheduling — the OS concepts that keep coming up in placement interviews, and how to answer them without reciting definitions.
+- [Big-O Notation, Explained Properly (In About 15 Minutes)](https://www.placementclass.com/blog/big-o-notation-for-placements/): What time complexity actually measures, how to read it off a loop, and the handful of complexities that cover almost every placement interview question.
+- [Percentage Shortcuts That Actually Save Time in Aptitude Tests](https://www.placementclass.com/blog/percentage-shortcuts-aptitude/): The fraction table, the successive-change formula and the product-constancy trick — the three percentage shortcuts worth memorising, with worked examples.
+- [The 90-Day Placement Preparation Plan (That Assumes You Have Classes Too)](https://www.placementclass.com/blog/90-day-placement-preparation-plan/): A realistic 90-day plan for campus placements — what to study in each month, how much time it actually takes, and how to tell whether it's working.
+
+## Other
+
+- [Freshers jobs](https://www.placementclass.com/jobs/): off-campus drives with official apply links
+- [FAQ](https://www.placementclass.com/faq/)
+- [About](https://www.placementclass.com/about/)
+- [Contact](https://www.placementclass.com/contact/)
