@@ -1,0 +1,1 @@
+import{i as o}from"./bootstrap.Clm4RIf9.js";import{r as i}from"./actions.CnuhieDW.js";let e=!1;function p(){e||(e=!0,o(),document.addEventListener("click",r=>{const t=r.target.closest("[data-job-apply]");!t||!t.dataset.jobApply||i(t.dataset.jobApply)}))}export{p as i};

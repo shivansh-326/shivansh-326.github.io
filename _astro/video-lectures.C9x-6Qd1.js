@@ -1,0 +1,1 @@
+function u(n,e){if(!n)return 0;let t=0;const r=`${e}#`;for(const c of Object.keys(n))if(c===e)t=Math.max(t,1);else if(c.startsWith(r)){const s=Number(c.slice(r.length));Number.isInteger(s)&&s>t&&(t=s)}return t}const i=(n,e)=>u(n,e)%2===1;function f(n,e,t){const r=u(n,e);return r%2===1===t?null:`${e}#${r+1}`}export{i,f as n};
